@@ -30,28 +30,28 @@
 
 ## 2. Master Phase Overview (Phase 00 – Phase 19)
 
-**Overall Progress:** `5 / 125` sub-phases completed (`4.0%`) · `1 / 20` phases completed
+**Overall Progress:** `38 / 125` sub-phases completed (`30.4%`) · `7 / 20` phases completed
 
 | Phase | Phase Title | Sub-Phases | Completed | Progress | Status | Owner Approval |
 | :-: | :--- | :---: | :---: | :---: | :--- | :--- |
 | **00** | Project Initialization & Planning | `00.1` – `00.3` (3) | 3 / 3 | 100% | `Completed` | `Approved` |
-| **01** | Workspace Scaffolding & Environment Setup | `01.1` – `01.5` (5) | 2 / 5 | 40% | `In Progress` | `Pending` |
-| **02** | Backend Core Infrastructure & Database Connection | `02.1` – `02.3` (3) | 0 / 3 | 0% | `Not Started` | `Pending` |
-| **03** | MongoDB Schema & Model Layer (8 Collections) | `03.1` – `03.5` (5) | 0 / 5 | 0% | `Not Started` | `Pending` |
-| **04** | Authentication & Role-Based Security API | `04.1` – `04.4` (4) | 0 / 4 | 0% | `Not Started` | `Pending` |
-| **05** | Core Catalogue, Delivery, Offers & Order Backend APIs | `05.1` – `05.10` (10) | 0 / 10 | 0% | `Not Started` | `Pending` |
-| **06** | Razorpay Payments, Reviews & Notification Hooks | `06.1` – `06.6` (6) | 0 / 6 | 0% | `Not Started` | `Pending` |
-| **07** | Frontend Foundation, Contexts, Services & Routing Shell | `07.1` – `07.6` (6) | 0 / 6 | 0% | `Not Started` | `Pending` |
-| **08** | Customer Home Page, About & Contact Storefront | `08.1` – `08.5` (5) | 0 / 5 | 0% | `Not Started` | `Pending` |
-| **09** | Product Catalogue, Category Pages & Product Detail | `09.1` – `09.6` (6) | 0 / 6 | 0% | `Not Started` | `Pending` |
-| **10** | Shopping Cart, Dual-Fulfillment Checkout & Razorpay Flow | `10.1` – `10.9` (9) | 0 / 9 | 0% | `Not Started` | `Pending` |
-| **11** | Customer Auth, Order History & Live Order Tracking | `11.1` – `11.5` (5) | 0 / 5 | 0% | `Not Started` | `Pending` |
-| **12** | Admin Portal Auth, Dashboard & Catalog CRUD | `12.1` – `12.7` (7) | 0 / 7 | 0% | `Not Started` | `Pending` |
-| **13** | Admin Orders, Inventory, Customers, Offers & Settings | `13.1` – `13.6` (6) | 0 / 6 | 0% | `Not Started` | `Pending` |
-| **14** | End-to-End Business Logic & Edge Case Hardening | `14.1` – `14.8` (8) | 0 / 8 | 0% | `Not Started` | `Pending` |
-| **15** | UI/UX Polish, Responsive Design & Accessibility Audit | `15.1` – `15.6` (6) | 0 / 6 | 0% | `Not Started` | `Pending` |
-| **16** | Security, Validation & Performance Optimization | `16.1` – `16.7` (7) | 0 / 7 | 0% | `Not Started` | `Pending` |
-| **17** | Comprehensive Automated & Manual QA Testing | `17.1` – `17.8` (8) | 0 / 8 | 0% | `Not Started` | `Pending` |
+| **01** | Development Environment & Folder Structure | `01.1` – `01.5` (5) | 5 / 5 | 100% | `Completed` | `Approved` |
+| **02** | Frontend Foundation | `02.1` – `02.3` (3) | 3 / 3 | 100% | `Completed` | `Approved` |
+| **03** | Design System & Reusable UI Components | `03.1` – `03.5` (5) | 5 / 5 | 100% | `Completed` | `Approved` |
+| **04** | Navbar, Footer & Global Layout | `04.1` – `04.4` (4) | 4 / 4 | 100% | `Completed` | `Approved` |
+| **05** | Complete Homepage Development | `05.1` – `05.10` (10) | 10 / 10 | 100% | `Completed` | `Approved` |
+| **06** | Shop, Category & Product Pages | `06.1` – `06.6` (6) | 6 / 6 | 100% | `Completed` | `Approved` |
+| **07** | Cart & Customer Shopping Experience | `07.1` – `07.6` (6) | 2 / 6 | 33% | `In Progress` | `Pending` |
+| **08** | Admin Portal Auth & Dashboard UI | `08.1` – `08.5` (5) | 0 / 5 | 0% | `Not Started` | `Pending` |
+| **09** | Admin Catalog & Inventory Management UI | `09.1` – `09.6` (6) | 0 / 6 | 0% | `Not Started` | `Pending` |
+| **10** | Admin Orders, Customers, Offers & Settings UI | `10.1` – `10.9` (9) | 0 / 9 | 0% | `Not Started` | `Pending` |
+| **11** | Backend Core Infrastructure & Database Models (8 Collections) | `11.1` – `11.5` (5) | 0 / 5 | 0% | `Not Started` | `Pending` |
+| **12** | Backend Authentication, Users & Catalog APIs | `12.1` – `12.7` (7) | 0 / 7 | 0% | `Not Started` | `Pending` |
+| **13** | Backend Delivery, Offers, Cart Validation & Order APIs | `13.1` – `13.6` (6) | 0 / 6 | 0% | `Not Started` | `Pending` |
+| **14** | Payment Gateway (Razorpay), Reviews & External Integrations | `14.1` – `14.8` (8) | 0 / 8 | 0% | `Not Started` | `Pending` |
+| **15** | Backend Validation, Security & Performance Hardening | `15.1` – `15.6` (6) | 0 / 6 | 0% | `Not Started` | `Pending` |
+| **16** | Full-Stack API Integration & End-to-End Wiring | `16.1` – `16.7` (7) | 0 / 7 | 0% | `Not Started` | `Pending` |
+| **17** | Comprehensive QA, Responsive Polish & Accessibility Audit | `17.1` – `17.8` (8) | 0 / 8 | 0% | `Not Started` | `Pending` |
 | **18** | Owner Data Onboarding & Pre-Launch Verification | `18.1` – `18.8` (8) | 0 / 8 | 0% | `Not Started` | `Pending` |
 | **19** | Production Deployment, Monitoring & Handover | `19.1` – `19.9` (9) | 0 / 9 | 0% | `Not Started` | `Pending` |
 
@@ -66,179 +66,179 @@
 | `00.2` | Technical Architecture Planning | `Completed` | `Approved` | Verified `docs/TECHNICAL_ARCHITECTURE.md` (MERN stack, 8 schemas, `/api/v1` endpoints, security & integrations) |
 | `00.3` | Development Tracking Setup | `Completed` | `Approved` | Created and verified `docs/PROJECT_TRACKER.md` covering Phases `00`–`19` (`00.1`–`19.9`) and 18 pre-launch decisions |
 
-### Phase 01 – Workspace Scaffolding & Environment Setup (`01.1` – `01.5`)
+### Phase 01 – Development Environment & Folder Structure (`01.1` – `01.5`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
 | `01.1` | Root `.gitignore`, README & JavaScript-Only Repo Conventions | `Completed` | `Approved` | Created `frontend/` & `backend/` directories, `.gitignore`, and `README.md` |
-| `01.2` | Frontend React + Vite Initialization (`frontend/package.json`, Tailwind, Core Deps) | `Completed` | `Pending` | Initialized JS-only Vite React app (`react@19.3.1`, `vite@8.4.3`, `tailwindcss@4.3.5`, `react-router-dom`, `axios`, `lucide-react`, `framer-motion`); verified `npm run build` & dev server |
-| `01.3` | Backend Node.js / Express Initialization (`backend/package.json`, `.env.example`) | `Not Started` | `Pending` | Express, Mongoose, JWT, bcryptjs, express-validator, cors, dotenv |
-| `01.4` | Tailwind CSS & Modern Indian Heritage Theme Configuration | `Not Started` | `Pending` | Exact palette tokens + `Playfair Display` & `Inter` font setup |
-| `01.5` | Local Dev Proxy, CORS & `/api/v1/health` Smoke Verification | `Not Started` | `Pending` | Verify frontend ↔ backend communication locally |
+| `01.2` | Frontend React + Vite Initialization (`frontend/package.json`, Tailwind, Core Deps) | `Completed` | `Approved` | Initialized JS-only Vite React app (`react@19.3.1`, `vite@8.4.3`, `tailwindcss@4.3.5`, `react-router-dom`, `axios`, `lucide-react`, `framer-motion`); verified `npm run build` & dev server |
+| `01.3` | Backend Node.js / Express Initialization (`backend/package.json`, `server.js`) | `Completed` | `Approved` | Initialized ES Module Express API (`express@^5.3.0`, `mongoose@^9.13.5`, `dotenv@^18.0.10`, `cors@^2.8.6`, `nodemon@^3.1.14`) and verified `GET /api/v1/health` (`200 OK`) |
+| `01.4` | Initial Folder Architecture, `.env.example` Templates & Doc Placeholders | `Completed` | `Approved` | Created `frontend/` & `backend/` directory trees with `.gitkeep`, `frontend/.env.example`, `backend/.env.example`, and `docs/` placeholders |
+| `01.5` | Local Dev Proxy, CORS & `/api/v1/health` Smoke Verification | `Completed` | `Approved` | Configured Vite `/api` proxy to `localhost:5000`, added live `axios` health probe in `App.jsx`, verified concurrent servers, CORS headers & `npm run build` |
 
-### Phase 02 – Backend Core Infrastructure & Database Connection (`02.1` – `02.3`)
+### Phase 02 – Frontend Foundation (`02.1` – `02.3`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `02.1` | Startup Env Validator (`config/env.js`) & MongoDB Atlas Connection (`config/db.js`) | `Not Started` | `Pending` | Graceful startup failure on invalid DB URI / missing secrets |
-| `02.2` | Core Backend Utilities (`asyncHandler`, `ApiError`, `ApiResponse`, `constants`, `orderNumber`) | `Not Started` | `Pending` | Standardized JSON envelopes and canonical 7 order statuses |
-| `02.3` | Express App (`app.js`), Global Error Handler (`errorMiddleware.js`) & 404 Guard | `Not Started` | `Pending` | Normalized Mongoose/JWT/validation error handling |
+| `02.1` | Application Setup (`BrowserRouter`, Theme Tokens, `CustomerLayout`, `AdminLayout`, `LoadingSpinner`) | `Completed` | `Approved` | Unified `src/styles/index.css` (`#F0E7D6`, `#5A3E2B`, `#87A96B`, `#D5851F`, `#EA2E00`, `#FFFFFF`, `Playfair Display`, `Inter`), wrapped `<BrowserRouter>` in `main.jsx`, built `CustomerLayout`, `AdminLayout`, and `LoadingSpinner` |
+| `02.2` | Route Architecture (`routePaths.js`, `ProtectedRoute`, `AdminRoute`, 13 Customer + 9 Admin Page Shells) | `Completed` | `Approved` | Created centralized `routePaths.js` (with `getCategoryPath`/`getProductPath`), route guards, shared `RoutePlaceholderCard.jsx`, and all 22 placeholder pages |
+| `02.3` | Global Application Structure (`AppRoutes.jsx`, `NotFoundPage`, `ErrorPage`, `ErrorBoundary` & `ScrollToTop`) | `Completed` | `Approved` | Wired all 13 customer routes, 9 admin routes, and `*` `NotFoundPage` in `AppRoutes.jsx`; wrapped `<ErrorBoundary>` + `<ScrollToTop />` in `App.jsx` and verified `npm run build` |
 
-### Phase 03 – MongoDB Schema & Model Layer (`03.1` – `03.5`)
+### Phase 03 – Design System & Reusable UI Components (`03.1` – `03.5`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `03.1` | `User` & Singleton `BusinessSettings` Mongoose Models | `Not Started` | `Pending` | Role separation (`customer`, `admin`), saved addresses, singleton key |
-| `03.2` | `Category` & `Product` Mongoose Models | `Not Started` | `Pending` | `weightVariants`, `freshness`, `dietary`, slug & text search indexes |
-| `03.3` | `Order` Mongoose Model | `Not Started` | `Pending` | Item snapshots, `Home Delivery` / `Store Pickup`, COD/Razorpay, `statusHistory` |
-| `03.4` | `Review`, `Coupon` & `DeliveryArea` Mongoose Models | `Not Started` | `Pending` | Moderation flags, percentage/flat caps, PIN serviceability |
-| `03.5` | Admin Bootstrap Seed (`seedAdmin.js`) & Default `BusinessSettings` Seeder | `Not Started` | `Pending` | CLI-only admin creation (no public `/admin/register`) |
+| `03.1` | Final Brand Identity (`brandConfig.js`, `BrandLogo.jsx`, `HeritageDivider.jsx`, Layout Branding) | `Completed` | `Approved` | Centralized brand constants, created custom SVG crest `BrandLogo.jsx` & `HeritageDivider.jsx`, integrated `<BrandLogo />` in `CustomerLayout` and `AdminLayout` |
+| `03.2` | Final Colour Palette (`index.css` `@theme` Tokens, Semantic Utilities & `themeTokens.js`) | `Completed` | `Approved` | Locked 6 canonical brand colours + controlled hover/tint derivatives, added semantic surface/badge/focus classes, and created `themeTokens.js` for all 7 order statuses & 3 stock states |
+| `03.3` | Typography (`Playfair Display` & `Inter` in `index.html`, Scale Utilities in `index.css`, `typography.js`) | `Completed` | `Approved` | Configured Google Fonts with `display=swap`, added 8 semantic typography classes (`heading-hero` through `price-tabular`), and exported `FONT_FAMILIES` & `TYPOGRAPHY_CLASSES` |
+| `03.4` | Reusable Components (16-Component UI Library & `components/index.js` Barrel Export) | `Completed` | `Approved` | Built 14 common primitives + `ProductCard` & `CategoryCard`, shared `uiHelpers.js`, refined `LoadingSpinner.jsx`, exported barrel index & verified build |
+| `03.5` | Design Consistency (`designSystem.js`, Component Audit & `HomePage` Design System Showcase) | `Completed` | `Approved` | Locked canonical spacing/radii/heights/shadows/transitions in `designSystem.js`, harmonized all 16 components, built interactive `HomePage` showcase & verified `npm run build` |
 
-### Phase 04 – Authentication & Role-Based Security API (`04.1` – `04.4`)
+### Phase 04 – Navbar, Footer & Global Layout (`04.1` – `04.4`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `04.1` | `bcryptjs` Password Helpers, `authMiddleware.js` & `authorizeRoles` Middleware | `Not Started` | `Pending` | JWT verification + active user check |
-| `04.2` | Customer Auth Endpoints (`register`, `login`, `me`, `logout`) | `Not Started` | `Pending` | Server-enforced `role: 'customer'` + `express-validator` |
-| `04.3` | Dedicated Admin Auth Endpoint (`POST /api/v1/auth/admin/login`) | `Not Started` | `Pending` | Rejects non-admin users with `403` |
-| `04.4` | Customer Profile & Saved Addresses CRUD (`/api/v1/users/*`) | `Not Started` | `Pending` | Default address toggle and address validation |
+| `04.1` | Desktop Navbar (`DesktopNavbar.jsx`, Utility Strip, Search, Account Menu & Cart Badge) | `Completed` | `Approved` | Built sticky `DesktopNavbar` with Chunar location & pickup strip, `BrandLogo`, `NavLink` active indicators, `/shop?q=...` search navigation, account dropdown & cart badge; exported via `components/index.js` |
+| `04.2` | Mobile Navbar & Slide-Out Navigation Drawer | `Completed` | `Approved` | Built sticky `MobileNavbar` (`lg:hidden`) with expandable inline search, cart badge & Framer Motion `AnimatePresence` drawer; exported via `components/index.js` |
+| `04.3` | Storefront Heritage Footer | `Completed` | `Approved` | Built 4-column Walnut Brown `Footer.jsx` (`BrandLogo`, Quick Links, 8 Categories, Chunar location/owner-pending hours, social placeholders & policy `Modal` disclosures); exported via `components/index.js` |
+| `04.4` | Global `CustomerLayout.jsx` Integration | `Completed` | `Approved` | Wired `DesktopNavbar`, `MobileNavbar` & `Footer` into `CustomerLayout.jsx` with skip-to-content link, `overflow-x-clip` sticky safety & layout props; configured vendor `codeSplitting` in `vite.config.js` and verified routes + zero-warning `npm run build` |
 
-### Phase 05 – Core Catalogue, Delivery, Offers & Order Backend APIs (`05.1` – `05.10`)
+### Phase 05 – Complete Homepage Development (`05.1` – `05.10`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `05.1` | Cloudinary Config, Multer Upload Middleware & `POST /api/v1/admin/upload` | `Not Started` | `Pending` | Image MIME/size validation + asset cleanup helper |
-| `05.2` | Public & Admin Category APIs (`/api/v1/categories`, `/api/v1/admin/categories`) | `Not Started` | `Pending` | Slug generation and `displayOrder` sorting |
-| `05.3` | Public Product Search, Filter, Sort & Detail APIs (`/api/v1/products`) | `Not Started` | `Pending` | Category, featured, stock availability & pagination |
-| `05.4` | Admin Product & Weight-Variant CRUD (`/api/v1/admin/products`) | `Not Started` | `Pending` | Variant pricing/stock validation and freshness fields |
-| `05.5` | Admin Inventory Control APIs (`/api/v1/admin/inventory`) | `Not Started` | `Pending` | Variant-level stock count and `isAvailable` updates |
-| `05.6` | Delivery Areas, Charges & Public/Admin Settings APIs (`/api/v1/delivery`, `/api/v1/settings/public`, `/api/v1/admin/settings`) | `Not Started` | `Pending` | Serviceability checks, free-delivery thresholds, pickup rules |
-| `05.7` | Coupons / Offers CRUD & Apply APIs (`/api/v1/coupons`, `/api/v1/admin/offers`) | `Not Started` | `Pending` | Date window, minimum subtotal, usage limit & percentage cap |
-| `05.8` | Authoritative Server-Side Cart Validation (`POST /api/v1/cart/validate`) | `Not Started` | `Pending` | Recomputes prices, checks variant stock, delivery & min order |
-| `05.9` | COD Order Creation, Atomic Stock Decrement, My Orders & Public Tracking (`/api/v1/orders`) | `Not Started` | `Pending` | Conditional atomic stock deduction + `orderNumber` + phone lookup |
-| `05.10` | Admin Orders Lifecycle, Customer Directory & Dashboard KPIs (`/api/v1/admin/orders`, `/customers`, `/dashboard`) | `Not Started` | `Pending` | Enforces valid 7-status delivery vs. pickup transitions |
+| `05.1` | Hero Section (`HeroSection.jsx`, Heritage Copy, Dual CTAs & Arched Showcase) | `Completed` | `Approved` | Built split Modern Indian Heritage `HeroSection` with `useReducedMotion` entrance, `PrimaryButton`/`SecondaryButton` `/shop` CTAs, placeholder-safe artwork frame & wired into `HomePage.jsx` |
+| `05.2` | Brand Introduction (`BrandIntroSection.jsx`, Authentic Chunar Identity, 3 Pillar Cards & `/about` CTA) | `Completed` | `Approved` | Built split `BrandIntroSection` with `"A SWEET TRADITION, A TASTE OF TOGETHERNESS."`, zero-fabrication Chunar identity, 3 White heritage pillar cards & `whileInView` reveal; exported via `components/index.js` & wired into `HomePage.jsx` |
+| `05.3` | Shop By Category (`ShopByCategorySection.jsx`, `placeholderCatalog.js` & 8 `CategoryCard` Grid) | `Completed` | `Approved` | Built responsive 8-category `ShopByCategorySection` on Warm Cream with `PLACEHOLDER_CATEGORIES` fallback, `/category/:slug` links, `Browse All Sweets` CTA & mounted on `HomePage.jsx` |
+| `05.4` | Best Sellers (`BestSellersSection.jsx`, `PLACEHOLDER_BEST_SELLERS` & Add-to-Cart Toast) | `Completed` | `Approved` | Built 6-item `BestSellersSection` on White with `250g/500g/1kg` tiers, placeholder disclosure banner, `ToastNotification` feedback, `Explore Full Menu` CTA & wired into `HomePage.jsx` |
+| `05.5` | Our Story (`OurStorySection.jsx`, Heritage Visual Frame, Craft Highlights & `/about` CTA) | `Completed` | `Approved` | Built 2-column `OurStorySection` on Warm Cream/Sage tint with `"A TRADITION OF SWEETNESS."`, `storyImageUrl`/`customStory` slots, 3 craft highlights, `Read Our Full Story` CTA & mounted on `HomePage.jsx` |
+| `05.6` | Special Occasions (`SpecialOccasionsSection.jsx`, 4 Occasion Cards & Bulk `/contact` Callout) | `Completed` | `Approved` | Built 4-column `SpecialOccasionsSection` on White (Wedding, Festivals, Family Celebrations, Gift Collections) linking to `/category/:slug` & `/shop`, Chunar bulk-enquiry `/contact` callout & mounted on `HomePage.jsx` |
+| `05.7` | Why Choose Us (`WhyChooseUsSection.jsx`, 6 Verified Storefront Promise Cards) | `Completed` | `Approved` | Built 3-column `WhyChooseUsSection` on Warm Cream with 6 White cards (Traditional Taste, Quality Products, Careful Packaging, Convenient Online Ordering, Home Delivery, Store Pickup) & mounted on `HomePage.jsx` |
+| `05.8` | Customer Reviews (`CustomerReviewsSection.jsx`, Illustrative Previews & Feedback Modal) | `Completed` | `Approved` | Built 3-column `CustomerReviewsSection` on White with 3 illustrative previews, star ratings, `"Share Your Feedback"` `Modal` + `ToastNotification` & mounted on `HomePage.jsx` |
+| `05.9` | Location Section (`LocationSection.jsx`, Chunar Store Card, Map/Landmark Frame & Directions CTA) | `Completed` | `Approved` | Built 2-column `LocationSection` on Warm Cream with Chunar Tehsil / Kachari address, `businessSettings` hours/phone/`embedUrl` slots, `"Get Directions"` Maps CTA, `/contact` link & mounted on `HomePage.jsx` |
+| `05.10` | Homepage Final Integration & Polish (`05.10`) | `Completed` | `Approved` | Audited all 9 sections (`05.1`–`05.9`), unified `viewport` `amount: 0.15`, added eager `HeroSection` image hints, added `HomePage.jsx` `<title>` metadata & prop pass-through, verified alternating surface cadence & zero-warning `npm run build` |
 
-### Phase 06 – Razorpay Payments, Reviews & Notification Hooks (`06.1` – `06.6`)
+### Phase 06 – Shop, Category & Product Pages (`06.1` – `06.6`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `06.1` | Razorpay SDK Setup & Create Order Endpoint (`POST /api/v1/payments/razorpay/create-order`) | `Not Started` | `Pending` | Authoritative server-calculated INR paise amount |
-| `06.2` | HMAC SHA-256 Payment Verification & Order Creation (`POST /api/v1/payments/razorpay/verify`) | `Not Started` | `Pending` | Timing-safe signature verification + atomic stock deduction |
-| `06.3` | Razorpay Webhook Endpoint (`POST /api/v1/payments/razorpay/webhook`) | `Not Started` | `Pending` | `X-Razorpay-Signature` verification for drop-off reconciliation |
-| `06.4` | Customer Order Cancellation Cutoff & Refund State (`PATCH /api/v1/orders/:orderNumber/cancel`) | `Not Started` | `Pending` | Enforces `BusinessSettings.cancellationPolicy.cutoffStatus` |
-| `06.5` | Product Reviews Submission & Admin Moderation APIs (`/api/v1/reviews`, `/api/v1/admin/reviews`) | `Not Started` | `Pending` | Approved review filtering and rating aggregation |
-| `06.6` | Decoupled `notificationService.js` Event Hooks | `Not Started` | `Pending` | Non-blocking WhatsApp/Email hook abstraction |
+| `06.1` | Shop Page (`ShopPage.jsx`, 8-Category `PLACEHOLDER_PRODUCTS`, `?q=` Sync, Filters & Sort) | `Completed` | `Approved` | Built `/shop` catalogue page with `?q=` `useSearchParams` sync, category/price/stock filters, sort `Select`, mobile filters drawer, `EmptyState` reset & `ToastNotification`; expanded `placeholderCatalog.js` to 15 items across all 8 categories |
+| `06.2` | Category Page (`CategoryPage.jsx`, Breadcrumbs, Quick-Switch Pills & Unknown-Slug Fallback) | `Completed` | `Approved` | Built dynamic `/category/:slug` page with breadcrumbs, 8-category pill switcher, availability/sort controls, slug-change filter reset, `EmptyState` unknown-slug fallback & extracted `useCartFeedback` + shared helpers |
+| `06.3` | Product Details Page (`ProductDetailPage.jsx`, Gallery, Weight Selector, Subtotal & Related Sweets) | `Completed` | `Approved` | Built `/product/:slug` page with gallery/thumbnails, dynamic weight pills, `PriceDisplay`, stock badge, `QuantitySelector` live subtotal, subtotal `ToastNotification` (`useCartFeedback`), `Sweet Not Found` fallback & 3 related items |
+| `06.4` | Weight Variations (`WeightVariantSelector.jsx`, `productPricing.js`, `?weight=` Sync & Single/Partial-OOS Packs) | `Completed` | `Approved` | Created `productPricing.js` & `WeightVariantSelector` (`sm`/`md`), integrated into `ProductCard` & `ProductDetailPage` (`?weight=` URL sync, configured-price note, single-pack `Assorted Box (500g)` & partial-OOS `Kaju Pista Roll`), enriched `useCartFeedback` payload |
+| `06.5` | Product Information (`ProductSpecifications.jsx`, Ingredients, Allergens, Shelf Life & Storage) | `Completed` | `Approved` | Built `ProductSpecifications` with accessible filter tabs & 4 specification cards (graceful fallbacks), enriched 15 placeholder items (`Item #17` disclosure) & integrated in `ProductDetailPage.jsx` |
+| `06.6` | Empty and Error States (`ProductGridSkeleton.jsx`, Loading/Error/Empty/OOS Hardening) | `Completed` | `Approved` | Created `ProductGridSkeleton` & hardened loading, `ErrorState` (`Try Again`), descriptive `EmptyState`, invalid-URL recovery & `ProductDetailPage` OOS variant-switch banner across all Phase 06 pages |
 
-### Phase 07 – Frontend Foundation, Contexts, Services & Routing Shell (`07.1` – `07.6`)
+### Phase 07 – Cart & Customer Shopping Experience (`07.1` – `07.6`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `07.1` | Axios Client (`apiClient.js`), Interceptors & Domain API Services | `Not Started` | `Pending` | Auth header injection and standardized API error parsing |
-| `07.2` | Context Providers (`AuthContext.jsx`, `CartContext.jsx`, `ToastContext.jsx`) & Hooks | `Not Started` | `Pending` | `localStorage` variant cart persistence + `/cart/validate` sync |
-| `07.3` | Shared UI Component Library (`Button`, `Input`, `Modal`, `Badge`, `Spinner`, `PriceTag`, `EmptyState`) | `Not Started` | `Pending` | Modern Indian Heritage tokens applied uniformly |
-| `07.4` | `CustomerLayout.jsx` (Header, Category Nav, Cart Drawer Trigger, Footer) | `Not Started` | `Pending` | Dynamic tagline/contact/hours from `/settings/public` |
-| `07.5` | `AdminLayout.jsx` (Responsive Sidebar, Top Bar, Sign-Out) | `Not Started` | `Pending` | Clean navigation across all 8 protected admin sections |
-| `07.6` | Route Configuration (`AppRoutes.jsx`, `ProtectedRoute.jsx`, `AdminRoute.jsx`) | `Not Started` | `Pending` | Maps all 13 customer routes and 9 admin routes |
+| `07.1` | Cart UI (`CartItemCard.jsx`, `CartSummaryBox.jsx` & `CartPage.jsx`) | `Completed` | `Approved` | Built `CartItemCard`, sticky `CartSummaryBox`, and `/cart` page (`EmptyState`, sample cart preview toggle, line subtotals & `ToastNotification`); exported via `components/index.js` |
+| `07.2` | Global Cart State (`CartContext`) (`07.2`) | `Completed` | `Pending` | Implemented `CartContext.jsx` & `useCart.js` with composite `${productId || slug}::${weightLabel}` keys & variant stock clamping; wrapped `App.jsx` in `CartProvider`; connected `CustomerLayout`, `BestSellersSection`, `ShopPage`, `CategoryPage`, `ProductDetailPage` & `CartPage` |
+| `07.3` | Customer Shopping Experience Enhancement (`07.3`) | `Not Started` | `Pending` | Scheduled per Phase 07 Cart roadmap |
+| `07.4` | Customer Shopping Experience Enhancement (`07.4`) | `Not Started` | `Pending` | Scheduled per Phase 07 Cart roadmap |
+| `07.5` | Persistent Cart Storage (`localStorage`) (`07.5`) | `Not Started` | `Pending` | Scheduled per Phase 07 Cart roadmap |
+| `07.6` | Phase 07 Cart & Shopping Experience Verification (`07.6`) | `Not Started` | `Pending` | Scheduled per Phase 07 Cart roadmap |
 
-### Phase 08 – Customer Home Page, About & Contact Storefront (`08.1` – `08.5`)
+### Phase 08 – Admin Portal Auth & Dashboard UI (`08.1` – `08.5`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `08.1` | Home Page (`/`) Hero Banner & Heritage Brand Positioning | `Not Started` | `Pending` | Tagline display + primary shop/pickup CTAs |
-| `08.2` | Home Page Featured Categories, Featured Sweets & Active Offers Banner | `Not Started` | `Pending` | Live data from `/categories`, `/products`, `/coupons/active` |
-| `08.3` | Home Page Fulfillment Highlights (Home Delivery & Store Pickup) & Quality Trust Strip | `Not Started` | `Pending` | Pure veg, fresh daily prep, Chunar location context |
-| `08.4` | About Us Page (`/about`) | `Not Started` | `Pending` | Placeholder-safe copy slot awaiting owner story |
-| `08.5` | Contact & Location Page (`/contact`) with Google Maps Embed & Shop Info | `Not Started` | `Pending` | Driven dynamically by `BusinessSettings` |
+| `08.1` | Admin Login Page (`/admin/login`) | `Not Started` | `Pending` | Dedicated admin sign-in portal |
+| `08.2` | Admin Sidebar, Responsive Mobile Drawer & Top Operational Bar | `Not Started` | `Pending` | Navigation across all 8 protected admin tools |
+| `08.3` | Admin Dashboard (`/admin/dashboard`) KPI Summary Cards | `Not Started` | `Pending` | Total orders, revenue, pending fulfillments & alerts |
+| `08.4` | Recent Orders Quick-Action Table & Fulfillment Breakdown | `Not Started` | `Pending` | Direct jump to `/admin/orders` |
+| `08.5` | Low-Stock / Out-of-Stock Alert Widget & Quick Links | `Not Started` | `Pending` | Direct jump to `/admin/inventory` |
 
-### Phase 09 – Product Catalogue, Category Pages & Product Detail (`09.1` – `09.6`)
+### Phase 09 – Admin Catalog & Inventory Management UI (`09.1` – `09.6`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `09.1` | `ProductCard.jsx` with Base Weight Price, Freshness Tag & Out-of-Stock State | `Not Started` | `Pending` | Quick view / add-to-cart interaction |
-| `09.2` | Full Catalogue Page (`/shop`) with Search, Category/Stock Filters & Sort | `Not Started` | `Pending` | Debounced query + URL search param sync |
-| `09.3` | Category Listing Page (`/category/:slug`) | `Not Started` | `Pending` | Category header banner + filtered product grid |
-| `09.4` | Product Detail Page (`/product/:slug`) Gallery & Interactive `WeightSelector.jsx` | `Not Started` | `Pending` | Dynamic price, SKU, stock count & quantity bounds per weight |
-| `09.5` | Freshness, Shelf-Life, Storage & Allergen UI (`FreshnessBadge.jsx`) | `Not Started` | `Pending` | Surfaces shelf-life and dietary disclosures clearly |
-| `09.6` | Customer Product Reviews Section & Review Form | `Not Started` | `Pending` | Displays approved reviews; logged-in submission |
+| `09.1` | Admin Categories Page (`/admin/categories`) Table & Active Toggle | `Not Started` | `Pending` | Sortable `displayOrder` and slug preview |
+| `09.2` | Category Create/Edit Modal with Image Upload Dropzone | `Not Started` | `Pending` | Preview before upload |
+| `09.3` | Admin Products Page (`/admin/products`) Searchable & Filterable Table | `Not Started` | `Pending` | Displays variant count, base price & availability |
+| `09.4` | Product Form & Dynamic `VariantEditor.jsx` (Weight Tiers, Prices, Stock, SKUs) | `Not Started` | `Pending` | Add/edit/remove multiple weight variants cleanly |
+| `09.5` | Product Freshness, Dietary/Allergen & Multi-Image Gallery Uploader UI | `Not Started` | `Pending` | Structured shelf-life, storage & allergen fields |
+| `09.6` | Admin Inventory Page (`/admin/inventory`) Inline Stock & Availability Toggles | `Not Started` | `Pending` | Rapid batch stock updates per weight variant |
 
-### Phase 10 – Shopping Cart, Dual-Fulfillment Checkout & Razorpay Flow (`10.1` – `10.9`)
+### Phase 10 – Admin Orders, Customers, Offers & Settings UI (`10.1` – `10.9`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `10.1` | Slide-Out `CartDrawer.jsx` & Instant Header Cart Counter | `Not Started` | `Pending` | Quick quantity adjustments and `/cart` / `/checkout` shortcuts |
-| `10.2` | Shopping Cart Page (`/cart`) with Variant Line Items & Subtotal Breakdown | `Not Started` | `Pending` | Separate line items per `(productId, weightLabel)` |
-| `10.3` | Coupon / Offer Code Application & Removal UI | `Not Started` | `Pending` | Live discount calculation and invalid-code messages |
-| `10.4` | Live `/cart/validate` Synchronization & Out-of-Stock Conflict Resolution | `Not Started` | `Pending` | Highlights changed prices or unavailable variants before checkout |
-| `10.5` | Checkout Page (`/checkout`) Fulfillment Toggle (`Home Delivery` vs. `Store Pickup`) | `Not Started` | `Pending` | Dynamic pickup lead-time and Chunar shop instructions |
-| `10.6` | Delivery Address Form, Saved Address Selector & Serviceable PIN/Area Check | `Not Started` | `Pending` | Prompts Store Pickup fallback if PIN is unserviceable |
-| `10.7` | Minimum Order Threshold Indicator & Dynamic Delivery Charge Calculation | `Not Started` | `Pending` | Displays free-delivery progress and blocks under-minimum submission |
-| `10.8` | Payment Selector (COD Cap Check + Razorpay Checkout Modal Integration) | `Not Started` | `Pending` | Triggers `/payments/razorpay/create-order` & `/verify` |
-| `10.9` | Order Success Page (`/order-success`) | `Not Started` | `Pending` | Displays `orderNumber`, fulfillment instructions & `/track-order` link |
+| `10.1` | Admin Orders Page (`/admin/orders`) Queue & Filters | `Not Started` | `Pending` | Filter by status, `fulfillmentType` & payment method |
+| `10.2` | Admin Order Detail Modal (Items Snapshot, Address, Razorpay/COD Info) | `Not Started` | `Pending` | Full operational breakdown per order |
+| `10.3` | `StatusUpdater.jsx` Validated 7-Status Transition Controls | `Not Started` | `Pending` | Prevents invalid Delivery vs. Pickup transitions |
+| `10.4` | Admin Customers Directory (`/admin/customers`) Search & Status Controls | `Not Started` | `Pending` | View customer accounts and active toggles |
+| `10.5` | Admin Customer Detail & Historical Orders Inspector | `Not Started` | `Pending` | Inspect past order metrics per customer |
+| `10.6` | Admin Offers Page (`/admin/offers`) Coupon List & Active Toggle | `Not Started` | `Pending` | Active/expired status badges and redemption counts |
+| `10.7` | Coupon Create/Edit Modal (Percentage/Flat, Min Order, Cap, Dates, Limit) | `Not Started` | `Pending` | Validation for date windows and discount caps |
+| `10.8` | Admin Delivery Areas Table & CRUD (`/admin/delivery-settings`) | `Not Started` | `Pending` | Area name, PIN code, fee, free threshold & serviceability |
+| `10.9` | Admin `BusinessSettings` Configuration Form (`/admin/delivery-settings`) | `Not Started` | `Pending` | Shop hours, contacts, map pin, pickup rules, COD caps & policies |
 
-### Phase 11 – Customer Auth, Order History & Live Order Tracking (`11.1` – `11.5`)
+### Phase 11 – Backend Core Infrastructure & Database Models (`11.1` – `11.5`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `11.1` | Customer Login Page (`/login`) | `Not Started` | `Pending` | Form validation, return-URL redirect & error feedback |
-| `11.2` | Customer Registration Page (`/register`) | `Not Started` | `Pending` | Validated name, 10-digit phone, optional email & password |
-| `11.3` | Customer Order History Page (`/my-orders`) & Order Detail Modal | `Not Started` | `Pending` | Item snapshots, payment badges & status indicators |
-| `11.4` | Customer Order Cancellation Action & Confirmation Dialog | `Not Started` | `Pending` | Respects owner-configured `cutoffStatus` |
-| `11.5` | Public Order Tracking Page (`/track-order`) & `OrderTimeline.jsx` | `Not Started` | `Pending` | Tracks all 7 states cleanly for Delivery & Pickup flows |
+| `11.1` | Startup Env Validator (`config/env.js`) & MongoDB Atlas Connection (`config/db.js`) | `Not Started` | `Pending` | Graceful failure on missing secrets or unreachable DB |
+| `11.2` | Core Utilities (`asyncHandler`, `ApiError`, `ApiResponse`, `constants`, `orderNumber`) & `errorMiddleware.js` | `Not Started` | `Pending` | Standardized JSON envelopes and canonical 7 order statuses |
+| `11.3` | `User`, `BusinessSettings`, `Category` & `Product` Mongoose Schemas & Indexes | `Not Started` | `Pending` | Role separation, singleton key, `weightVariants`, `freshness`, `dietary` |
+| `11.4` | `Order`, `Review`, `Coupon` & `DeliveryArea` Mongoose Schemas & Indexes | `Not Started` | `Pending` | Immutable item snapshots, payment metadata, PIN serviceability |
+| `11.5` | Secure Admin Bootstrap Seed (`seedAdmin.js`) & Default `BusinessSettings` Seeder | `Not Started` | `Pending` | CLI-only admin provisioning (no public `/admin/register`) |
 
-### Phase 12 – Admin Portal Auth, Dashboard & Catalog CRUD (`12.1` – `12.7`)
+### Phase 12 – Backend Authentication, Users & Catalog APIs (`12.1` – `12.7`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `12.1` | Admin Login Page (`/admin/login`) | `Not Started` | `Pending` | Role-isolated sign-in rejecting customer tokens |
-| `12.2` | Admin Dashboard (`/admin/dashboard`) KPI Cards, Recent Orders & Low-Stock Alerts | `Not Started` | `Pending` | Live metrics from `/api/v1/admin/dashboard` |
-| `12.3` | Category Management Page (`/admin/categories`) | `Not Started` | `Pending` | Create, edit, reorder, toggle active & upload image |
-| `12.4` | Product Management Table (`/admin/products`) with Search & Category Filters | `Not Started` | `Pending` | Overview of variants, base prices & availability |
-| `12.5` | Product Form & Dynamic `VariantEditor.jsx` (Weight Tiers, Prices, Stock, SKUs) | `Not Started` | `Pending` | Add/remove multiple weight variants cleanly |
-| `12.6` | Product Freshness, Dietary/Allergen & Cloudinary Multi-Image Uploader | `Not Started` | `Pending` | Full metadata coverage per sweet |
-| `12.7` | Product Deletion & Master Availability Toggle Verification | `Not Started` | `Pending` | Confirms safe cleanup of Cloudinary assets |
+| `12.1` | `bcryptjs` Helpers, `authMiddleware.js` & `authorizeRoles('admin')` Middleware | `Not Started` | `Pending` | JWT signature check + active user validation |
+| `12.2` | Customer Auth (`register`, `login`, `me`, `logout`) & `POST /api/v1/auth/admin/login` | `Not Started` | `Pending` | Hardcoded `role: 'customer'` on register; `403` on non-admin login |
+| `12.3` | Customer Profile & Saved Addresses CRUD (`/api/v1/users/*`) | `Not Started` | `Pending` | Default address enforcement and validation |
+| `12.4` | Cloudinary Config, Multer Upload Middleware & `POST /api/v1/admin/upload` | `Not Started` | `Pending` | MIME/size validation + orphaned image cleanup helper |
+| `12.5` | Public & Admin Category CRUD APIs (`/api/v1/categories`, `/api/v1/admin/categories`) | `Not Started` | `Pending` | Slug uniqueness and `displayOrder` sorting |
+| `12.6` | Public Product Search, Filter, Sort & Detail APIs (`/api/v1/products`) | `Not Started` | `Pending` | Text search, category slug, featured & availability filters |
+| `12.7` | Admin Product CRUD & Inventory Control APIs (`/api/v1/admin/products`, `/api/v1/admin/inventory`) | `Not Started` | `Pending` | Variant-level price/stock updates & master toggle |
 
-### Phase 13 – Admin Orders, Inventory, Customers, Offers & Settings (`13.1` – `13.6`)
+### Phase 13 – Backend Delivery, Offers, Cart Validation & Order APIs (`13.1` – `13.6`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `13.1` | Admin Orders Page (`/admin/orders`) Queue, Filters & Detail Inspector | `Not Started` | `Pending` | Filter by status, `fulfillmentType`, payment method |
-| `13.2` | `StatusUpdater.jsx` Order Lifecycle Transition UI | `Not Started` | `Pending` | Shows valid next states per Delivery vs. Pickup order |
-| `13.3` | Admin Inventory Page (`/admin/inventory`) Fast Stock & Out-of-Stock Controls | `Not Started` | `Pending` | Inline stock updates per variant without editing full product |
-| `13.4` | Admin Customers Page (`/admin/customers`) Directory & Order History View | `Not Started` | `Pending` | Search customers and toggle `isActive` status |
-| `13.5` | Admin Offers Page (`/admin/offers`) Coupon CRUD & Active Scheduling | `Not Started` | `Pending` | Flat/percentage rules, caps, usage counters |
-| `13.6` | Admin Delivery & Store Settings (`/admin/delivery-settings`) | `Not Started` | `Pending` | `DeliveryArea` management + `BusinessSettings` configuration form |
+| `13.1` | Delivery Area Serviceability, Public Settings & Admin Settings APIs (`/api/v1/delivery`, `/settings/public`, `/admin/*`) | `Not Started` | `Pending` | Zone fee calculation, free-delivery threshold & singleton settings |
+| `13.2` | Public & Admin Coupon / Offer APIs (`/api/v1/coupons`, `/api/v1/admin/offers`) | `Not Started` | `Pending` | Date window, usage limit, min order & cap enforcement |
+| `13.3` | Authoritative Server-Side Cart Validation API (`POST /api/v1/cart/validate`) | `Not Started` | `Pending` | Recomputes prices, checks variant stock, delivery fee & minimum order |
+| `13.4` | COD Order Placement (`POST /api/v1/orders`) with Atomic Variant Stock Deduction | `Not Started` | `Pending` | Prevents negative stock and validates COD limits |
+| `13.5` | Customer Order History, Public Tracking & Cutoff Cancellation (`/api/v1/orders/*`) | `Not Started` | `Pending` | Phone + `orderNumber` tracking & configurable cutoff enforcement |
+| `13.6` | Admin Order Lifecycle Management (7-State Machine), Customer Directory & Dashboard KPIs | `Not Started` | `Pending` | Enforces valid Delivery vs. Pickup transitions and appends `statusHistory` |
 
-### Phase 14 – End-to-End Business Logic & Edge Case Hardening (`14.1` – `14.8`)
+### Phase 14 – Payment Gateway (Razorpay), Reviews & External Integrations (`14.1` – `14.8`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `14.1` | Concurrent Checkout & Atomic Variant Stock Race-Condition Verification | `Not Started` | `Pending` | Ensure stock cannot go negative under simultaneous orders |
-| `14.2` | Minimum Order Value & Non-Serviceable PIN Boundary Testing | `Not Started` | `Pending` | Verify server + UI enforcement across both thresholds |
-| `14.3` | Coupon Expiry, Usage Limit & Max Discount Cap Edge Cases | `Not Started` | `Pending` | Verify atomic `usedCount` increment & rollback on failure |
-| `14.4` | Razorpay Payment Failure, Tampered Signature & Webhook Idempotency Testing | `Not Started` | `Pending` | Verify invalid signatures never create `Paid` orders |
-| `14.5` | COD Maximum Limit & Invalid Status Transition Guardrails | `Not Started` | `Pending` | Verify Pickup cannot enter `Out for Delivery` and vice versa |
-| `14.6` | Customer Cancellation Window & Stock Restoration Verification | `Not Started` | `Pending` | Verify inventory restores cleanly upon eligible cancellation |
-| `14.7` | Guest vs. Logged-In Checkout & Stale `localStorage` Cart Recovery | `Not Started` | `Pending` | Handle deleted products/variants gracefully |
-| `14.8` | React Error Boundaries, Loading Skeletons & Network Retry UX | `Not Started` | `Pending` | Zero blank screens on API timeouts |
+| `14.1` | Razorpay SDK Config & Create Order Endpoint (`POST /api/v1/payments/razorpay/create-order`) | `Not Started` | `Pending` | Authoritative INR paise calculation on server |
+| `14.2` | HMAC SHA-256 Signature Verification & Paid Order Creation (`POST /api/v1/payments/razorpay/verify`) | `Not Started` | `Pending` | Timing-safe HMAC verification + atomic stock deduction |
+| `14.3` | Razorpay Webhook Reconciliation (`POST /api/v1/payments/razorpay/webhook`) | `Not Started` | `Pending` | Verifies `X-Razorpay-Signature` for drop-off resilience |
+| `14.4` | Refund Status Tracking & Stock Restoration on Eligible Cancellation | `Not Started` | `Pending` | Restores variant stock and flags online refunds cleanly |
+| `14.5` | Product Review Submission & Admin Moderation APIs (`/api/v1/reviews`, `/api/v1/admin/reviews`) | `Not Started` | `Pending` | Approved-only storefront listing & average rating summary |
+| `14.6` | Decoupled `notificationService.js` Adapter (WhatsApp / Email Hooks) | `Not Started` | `Pending` | Non-blocking event hooks ready for owner credentials |
+| `14.7` | Concurrent Checkout Stock Race-Condition & Transaction Hardening | `Not Started` | `Pending` | Verifies rollback safety across multi-item carts |
+| `14.8` | Update `docs/API_DOCUMENTATION.md` with Complete `/api/v1` Reference | `Not Started` | `Pending` | Full request/response schemas and status codes |
 
-### Phase 15 – UI/UX Polish, Responsive Design & Accessibility Audit (`15.1` – `15.6`)
+### Phase 15 – Backend Validation, Security & Performance Hardening (`15.1` – `15.6`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `15.1` | Mobile Viewport Audit (`320px`–`480px`) Across All Customer Pages | `Not Started` | `Pending` | Verify thumb-friendly weight selectors, cart & checkout |
-| `15.2` | Tablet & Desktop Responsiveness Audit for Customer & Admin Portals | `Not Started` | `Pending` | Verify tables/modals scale cleanly |
-| `15.3` | Modern Indian Heritage Design System Compliance Audit | `Not Started` | `Pending` | Audit exact hex tokens, `Playfair Display` & `Inter` usage |
-| `15.4` | Framer Motion Transitions & `prefers-reduced-motion` Support | `Not Started` | `Pending` | Smooth, non-janky UI polish |
-| `15.5` | Keyboard Navigation, ARIA Labels, Focus States & WCAG Contrast Audit | `Not Started` | `Pending` | Verify `#5A3E2B` / `#FFFFFF` contrast ratios |
-| `15.6` | Empty States, Fallback Images & INR Currency Formatting Audit | `Not Started` | `Pending` | Consistent `₹` formatting and clear empty-cart/order states |
+| `15.1` | Comprehensive `express-validator` Coverage & Mass-Assignment Audit | `Not Started` | `Pending` | Strict param, query & payload sanitization |
+| `15.2` | Rate Limiting (`express-rate-limit`), Helmet Security Headers & CORS Hardening | `Not Started` | `Pending` | Protects auth, tracking & payment routes |
+| `15.3` | MongoDB Query & Index Performance Audit (`explain()`) | `Not Started` | `Pending` | Verify indexed product search, order lookup & admin queries |
+| `15.4` | Centralized Error Normalization & Unhandled Rejection Guard | `Not Started` | `Pending` | Zero leaked stack traces in production mode |
+| `15.5` | Backend Unit Tests (Pricing, Coupons, Delivery Charges, State Machine) | `Not Started` | `Pending` | Pure business logic test suite |
+| `15.6` | Backend API Integration Tests (Auth, RBAC, Cart Validation, COD & Razorpay Mocks) | `Not Started` | `Pending` | Verified HTTP status codes and payloads |
 
-### Phase 16 – Security, Validation & Performance Optimization (`16.1` – `16.7`)
+### Phase 16 – Full-Stack API Integration & End-to-End Wiring (`16.1` – `16.7`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `16.1` | `express-validator` Input Sanitization & Mass-Assignment Audit | `Not Started` | `Pending` | Audit every public & admin endpoint |
-| `16.2` | Rate Limiting (`express-rate-limit`), Helmet Security Headers & CORS Hardening | `Not Started` | `Pending` | Protect auth, tracking & payment endpoints from abuse |
-| `16.3` | Environment Secret Isolation & Frontend Bundle Leak Audit | `Not Started` | `Pending` | Confirm zero secret keys in `frontend/dist` |
-| `16.4` | MongoDB Index & Query Plan Audit (`explain()`) | `Not Started` | `Pending` | Verify indexed product search, order lookup & admin filters |
-| `16.5` | Cloudinary Delivery Optimization (`f_auto, q_auto`) & Image Lazy Loading | `Not Started` | `Pending` | Fast mobile storefront loading |
-| `16.6` | Route-Level Code Splitting (`React.lazy` / `Suspense`) & Bundle Size Check | `Not Started` | `Pending` | Split admin bundle from customer storefront bundle |
-| `16.7` | Lighthouse Performance, Accessibility & Best Practices Baseline | `Not Started` | `Pending` | Document scores prior to QA phase |
+| `16.1` | Axios `apiClient.js`, Interceptors & Domain Services (`frontend/src/services/`) | `Not Started` | `Pending` | JWT header injection and normalized API error handling |
+| `16.2` | `AuthContext` Session Rehydration, Protected Routes & Profile/Addresses Sync | `Not Started` | `Pending` | Customer & Admin login flows connected to `/api/v1/auth` |
+| `16.3` | Live Storefront Catalogue, Search, Weight Variants & Reviews Wiring | `Not Started` | `Pending` | Real `/categories`, `/products`, `/reviews` & `/settings/public` data |
+| `16.4` | Live Cart Validation (`POST /api/v1/cart/validate`), Coupons & Min Order Sync | `Not Started` | `Pending` | Authoritative backend pricing and stock conflict resolution |
+| `16.5` | Live Checkout Dual-Fulfillment, COD & Razorpay Modal E2E Wiring | `Not Started` | `Pending` | Full payment verification -> `/order-success` flow |
+| `16.6` | Live Order History, Public Tracking & Customer Cancellation Wiring | `Not Started` | `Pending` | End-to-end 7-status timeline & cutoff rules |
+| `16.7` | Live Admin Portal Wiring (Dashboard, Cloudinary Upload, Catalog, Inventory, Orders, Offers, Settings) | `Not Started` | `Pending` | Complete end-to-end admin operations |
 
-### Phase 17 – Comprehensive Automated & Manual QA Testing (`17.1` – `17.8`)
+### Phase 17 – Comprehensive QA, Responsive Polish & Accessibility Audit (`17.1` – `17.8`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
 | :--- | :--- | :--- | :--- | :--- |
-| `17.1` | Backend Unit Tests (Pricing, Coupons, Delivery Fees, State Machine) | `Not Started` | `Pending` | Pure business logic test suite |
-| `17.2` | Backend API Integration Tests (Auth, RBAC, Catalogue, Cart Validation, Orders) | `Not Started` | `Pending` | Full route coverage against test DB |
-| `17.3` | Razorpay Verification & Webhook Integration Tests | `Not Started` | `Pending` | Valid & tampered HMAC signature assertions |
-| `17.4` | Frontend Component & Context Tests (`CartContext`, `WeightSelector`, Checkout Forms) | `Not Started` | `Pending` | Verify weight-tier cart math and validation UI |
-| `17.5` | E2E QA Scenario 1: Browse → Weight Variant → Home Delivery COD → Track Order | `Not Started` | `Pending` | Full customer journey pass |
-| `17.6` | E2E QA Scenario 2: Store Pickup → Razorpay Test Payment → Order Success → Cancel | `Not Started` | `Pending` | Full online-payment & pickup journey pass |
-| `17.7` | E2E QA Scenario 3: Admin Catalog CRUD → Inventory Toggle → Order Fulfillment | `Not Started` | `Pending` | Full admin workflow pass |
-| `17.8` | Cross-Browser QA (Chrome, Edge, Mobile Browsers) & Bug Fix Closure | `Not Started` | `Pending` | Zero open critical/high defects |
+| `17.1` | Mobile Viewport Audit (`320px`–`480px`) Across Customer Storefront | `Not Started` | `Pending` | Thumb-friendly variant pills, cart & checkout |
+| `17.2` | Tablet & Desktop Responsiveness & Modern Indian Heritage Brand Audit | `Not Started` | `Pending` | Verify palette tokens, `Playfair Display`, `Inter` & Framer Motion |
+| `17.3` | Keyboard Navigation, ARIA Attributes, Contrast Ratios & Error Boundary Audit | `Not Started` | `Pending` | WCAG contrast and zero blank-screen error states |
+| `17.4` | Frontend Component & Context Tests + Bundle Code-Splitting (`React.lazy`) | `Not Started` | `Pending` | Split admin bundle from customer storefront bundle |
+| `17.5` | E2E QA Scenario 1: Browse → Weight Variant → Home Delivery COD → Track Order | `Not Started` | `Pending` | Full customer delivery journey pass |
+| `17.6` | E2E QA Scenario 2: Store Pickup → Razorpay Test Mode → Order Success → Cancel | `Not Started` | `Pending` | Full online-payment & pickup journey pass |
+| `17.7` | E2E QA Scenario 3: Admin Catalog CRUD → Inventory Toggle → Order Lifecycle Fulfillment | `Not Started` | `Pending` | Full admin operational pass |
+| `17.8` | Cross-Browser QA (Chrome, Edge, Mobile Browsers) & `docs/TESTING_CHECKLIST.md` Sign-Off | `Not Started` | `Pending` | Zero open critical/high defects |
 
 ### Phase 18 – Owner Data Onboarding & Pre-Launch Verification (`18.1` – `18.8`)
 | Sub-Phase ID | Task / Deliverable | Status | Approval | Notes / Verified Artifacts |
@@ -303,3 +303,36 @@ All **18 business decisions** below originate from [PROJECT_REQUIREMENTS.md](./P
 | 2026-12-14 | `00.3` | Authored `docs/PROJECT_TRACKER.md` | `Completed` | Established 20-phase (`00.1`–`19.9`) checklist, status/approval governance & 18-item Pre-Launch Owner Tracker |
 | 2026-12-14 | `01.1` | Created root directories (`frontend/`, `backend/`), `.gitignore`, and `README.md` | `Completed` | Marked Phase `00` (`00.3`) `Approved`; initialized Phase `01` root layout with no premature `package.json` files |
 | 2026-12-14 | `01.2` | Initialized React + Vite + Tailwind CSS frontend (`frontend/`) in JavaScript | `Completed` | Approved `01.1`; installed core frontend deps, verified `npm run build` and Vite dev server (`127.0.0.1:5173`) |
+| 2026-12-15 | `01.3` | Initialized Node.js + Express backend (`backend/`) in ES Modules JavaScript | `Completed` | Approved `01.2`; installed `express`, `mongoose`, `dotenv`, `cors`, `nodemon` and verified `GET /api/v1/health` (`200 OK`) |
+| 2026-12-15 | `01.4` | Established initial folder architecture across `frontend/`, `backend/`, and `docs/` | `Completed` | Approved `01.3`; added `.gitkeep` placeholders, `frontend/src/styles/theme.css`, `.env.example` templates, and 3 doc placeholders |
+| 2026-12-15 | `01.5` | Configured Vite proxy & verified concurrent frontend-backend communication | `Completed` | Approved `01.4`; verified direct & proxied `/api/v1/health`, CORS headers for `http://localhost:5173`, `App.jsx` probe, and `npm run build` (Phase `01` complete) |
+| 2026-12-15 | `02.1` | Configured frontend foundation (`BrowserRouter`, theme CSS, layouts, `LoadingSpinner`) & aligned tracker to 20-phase Master Roadmap | `Completed` | Approved `01.5`; consolidated `src/styles/index.css`, wired `CustomerLayout` & `AdminLayout`, and verified Vite dev server + production build |
+| 2026-12-15 | `02.2` | Created route constants, route guards (`ProtectedRoute`, `AdminRoute`), and all 22 placeholder pages | `Completed` | Approved `02.1`; created 13 customer pages, 9 admin pages, `routePaths.js`, and `RoutePlaceholderCard.jsx`; verified JSX transforms and production build |
+| 2026-12-15 | `02.3` | Completed global application routing, error fallback (`ErrorBoundary`, `ErrorPage`), and `NotFoundPage` | `Completed` | Approved `02.2`; wired `AppRoutes.jsx` into `App.jsx`, added nav links to layouts, verified route HTTP `200` checks & `npm run build` (Phase `02` complete) |
+| 2026-12-15 | `03.1` | Established centralized brand identity (`brandConfig.js`), custom SVG `BrandLogo.jsx`, and `HeritageDivider.jsx` | `Completed` | Approved `02.3`; wired `<BrandLogo />` in `CustomerLayout` & `AdminLayout` and verified production build + Vite dev transforms |
+| 2026-12-15 | `03.2` | Locked Modern Indian Heritage colour palette in `index.css` and created `themeTokens.js` | `Completed` | Approved `03.1`; added 6 core + 5 derivative tokens, semantic surface/badge utilities, 7 order-status & 3 stock-status helpers, verified compiled CSS & production build |
+| 2026-12-15 | `03.3` | Standardized Modern Indian Heritage typography (`Playfair Display` & `Inter`) and created `typography.js` | `Completed` | Approved `03.2`; updated `index.html` Google Fonts (`display=swap`), added 8 typography scale utilities in `index.css`, verified compiled CSS & `npm run build` |
+| 2026-12-15 | `03.4` | Built 16-component reusable UI library (`common/` + `customer/`) and `src/components/index.js` barrel export | `Completed` | Approved `03.3`; created `PrimaryButton`, `SecondaryButton`, `SectionHeading`, `Container`, `Badge`, `Input`, `Select`, `Modal`, `QuantitySelector`, `PriceDisplay`, `EmptyState`, `ErrorState`, `ToastNotification`, `ProductCard`, `CategoryCard`, refined `LoadingSpinner`, verified imports & `npm run build` |
+| 2026-12-15 | `03.5` | Audited design consistency (`designSystem.js`) and built interactive `HomePage` showcase | `Completed` | Approved `03.4`; unified `h-9`/`h-11`/`h-12` heights, `rounded-2xl` card shadows, `amber-glow/50` focus rings, verified Vite dev serve & `npm run build` (Phase `03` complete) |
+| 2026-12-15 | `04.1` | Built `DesktopNavbar.jsx` and exported via `src/components/index.js` | `Completed` | Approved `03.5`; added utility strip, active nav links, `/shop?q=` search bar, account dropdown, cart badge, verified Vite transform & `npm run build` |
+| 2026-12-15 | `04.2` | Built `MobileNavbar.jsx` with slide-out drawer and exported via `src/components/index.js` | `Completed` | Approved `04.1`; added sticky mobile header (`h-11` touch targets), expandable inline search, Framer Motion `AnimatePresence` drawer, account section & Chunar footer strip; verified Vite transform & `npm run build` |
+| 2026-12-15 | `04.3` | Built responsive heritage `Footer.jsx` and exported via `src/components/index.js` | `Completed` | Approved `04.2`; built 4-column Walnut Brown footer with light `BrandLogo`, Quick Links, 8 category routes, Chunar location, owner-pending contact/hours slot, social & policy `Modal` disclosures; verified Vite transform & `npm run build` |
+| 2026-12-15 | `04.4` | Integrated `DesktopNavbar`, `MobileNavbar` & `Footer` into `CustomerLayout.jsx` | `Completed` | Approved `04.3`; added skip-to-content link, `overflow-x-clip` sticky safety, forwarded layout props, added Vite 8 vendor `codeSplitting` in `vite.config.js`, verified customer routes (`/`, `/shop`, `/about`, `/contact`, `/cart`, `/track-order`) & zero-warning `npm run build` (Phase `04` complete) |
+| 2026-12-15 | `05.1` | Built `HeroSection.jsx`, exported via `src/components/index.js` & wired into `HomePage.jsx` | `Completed` | Approved `04.4` (Phase `04` `Approved`); added split heritage layout, `"HAR KHUSHI MEIN MITHAAS!"`, dual `/shop` CTAs, trust highlights, arched placeholder-safe showcase, `useReducedMotion` entrance & verified Vite transform & zero-warning `npm run build` |
+| 2026-12-15 | `05.2` | Built `BrandIntroSection.jsx`, exported via `src/components/index.js` & mounted in `HomePage.jsx` | `Completed` | Approved `05.1`; added editorial split layout, `"A SWEET TRADITION, A TASTE OF TOGETHERNESS."`, 3 identity pillar cards, `/about` CTA, `whileInView` reveal (`useReducedMotion`) & verified Vite transform & zero-warning `npm run build` |
+| 2026-12-15 | `05.3` | Created `placeholderCatalog.js` & `ShopByCategorySection.jsx`; mounted in `HomePage.jsx` | `Completed` | Approved `05.2`; added 8 illustrative categories (`image: null`), responsive 1/2/3/4-column Warm Cream grid routing to `/category/:slug`, `Browse All Sweets` `/shop` CTA & verified Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `05.4` | Extended `placeholderCatalog.js` & built `BestSellersSection.jsx`; mounted in `HomePage.jsx` | `Completed` | Approved `05.3`; added 6 illustrative proposal sweets (`250g`/`500g`/`1kg`), placeholder notice, `ToastNotification` add-to-cart feedback, `Explore Full Menu` `/shop` CTA & verified Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `05.5` | Built `OurStorySection.jsx`, exported via `src/components/index.js` & mounted in `HomePage.jsx` | `Completed` | Approved `05.4`; added 2-column Warm Cream/Sage story layout, `"A TRADITION OF SWEETNESS."`, placeholder-safe kitchen artwork, `storyImageUrl`/`customStory` props, 3 craft highlights, `/about` CTA & verified Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `05.6` | Built `SpecialOccasionsSection.jsx`, exported via `src/components/index.js` & mounted in `HomePage.jsx` | `Completed` | Approved `05.5`; added 4-column occasion cards (`Wedding`, `Festivals`, `Family Celebrations`, `Gift Collections`), working collection routes, bulk enquiry `/contact` bar & verified Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `05.7` | Built `WhyChooseUsSection.jsx`, exported via `src/components/index.js` & mounted in `HomePage.jsx` | `Completed` | Approved `05.6`; added Warm Cream 3-column grid with 6 verified highlights (`Traditional Taste` to `Store Pickup`), zero fabricated claims, `whileInView` reveal (`useReducedMotion`) & verified Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `05.8` | Built `CustomerReviewsSection.jsx`, exported via `src/components/index.js` & mounted in `HomePage.jsx` | `Completed` | Approved `05.7`; added 3-column White testimonials layout with illustrative preview cards, `Share Your Feedback` validated `Modal` + `ToastNotification`, zero fake reviews & verified Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `05.9` | Built `LocationSection.jsx`, exported via `src/components/index.js` & mounted in `HomePage.jsx` | `Completed` | Approved `05.8`; added Warm Cream 2-column Chunar Tehsil / Kachari store card + map/landmark frame, `businessSettings` props, `"Get Directions"` external CTA, `/contact` link & verified Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `05.10` | Completed Homepage Final Polish across `HomePage.jsx` & sections `05.1`–`05.9` | `Completed` | Approved `05.9`; standardized `viewport` `amount: 0.15`, added `HeroSection` eager decoding, added `HomePage.jsx` `<title>` & Phase 16 prop forwarding, confirmed alternating Cream/White/Sage cadence, zero dead `#` links, HTTP `200` routes & zero-warning `npm run build` (Phase `05` complete) |
+| 2026-12-15 | `06.1` | Built `ShopPage.jsx` & expanded `placeholderCatalog.js` (`PLACEHOLDER_PRODUCTS`) | `Completed` | Approved `05.10` (Phase `05` `Approved`); added 15 illustrative products across all 8 categories (including out-of-stock item), `?q=` URL sync, category/price/stock filters, sorting, mobile drawer, `EmptyState`, `ToastNotification`, verified homepage exports & zero-warning `npm run build` |
+| 2026-12-15 | `06.2` | Built `CategoryPage.jsx`, extracted `useCartFeedback.js` & shared catalog helpers | `Completed` | Approved `06.1`; built `/category/:slug` with breadcrumbs, 8-category pill switcher, `In Stock Only` + sort controls, slug filter reset, `Category Not Found` `EmptyState`, verified all 8 category slugs (`missingCategories: 0`) & zero-warning `npm run build` |
+| 2026-12-15 | `06.3` | Built `ProductDetailPage.jsx` & extended `useCartFeedback.js` with subtotal toast | `Completed` | Approved `06.2`; built `/product/:slug` gallery, weight pills (`250g`/`500g`/`1kg`), stock status, `QuantitySelector` live subtotal, `/cart` CTA, 3 related sweets, verified 15/15 unique slugs & zero-warning `npm run build` |
+| 2026-12-15 | `06.4` | Standardized weight variations (`WeightVariantSelector.jsx` & `productPricing.js`) across catalog & product pages | `Completed` | Approved `06.3`; created `WeightVariantSelector` (`sm`/`md`) & `productPricing.js`, integrated into `ProductCard` & `ProductDetailPage` (`?weight=` sync, configured-price note), added single-pack & partial-OOS placeholder tiers, enriched cart payload & verified ESM checks, Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `06.5` | Built `ProductSpecifications.jsx` & enriched `placeholderCatalog.js` dietary/shelf-life specs | `Completed` | Approved `06.4`; built tabbed/4-card `ProductSpecifications` (ingredients, allergens, shelf life, storage with fallbacks), mounted in `ProductDetailPage.jsx`, enriched all 15 sample items & verified ESM metadata, Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `06.6` | Created `ProductGridSkeleton.jsx` & hardened Empty/Error/Loading/OOS states across Phase 06 pages | `Completed` | Approved `06.5`; exported `ProductGridSkeleton`, wired `ErrorState` retry & skeletons into `ShopPage`/`CategoryPage`/`ProductDetailPage`, added OOS quick-switch callout & verified all 7 catalogue/edge routes & zero-warning `npm run build` (Phase `06` complete) |
+| 2026-12-15 | `07.1` | Built `CartItemCard.jsx`, `CartSummaryBox.jsx` & `CartPage.jsx` | `Completed` | Approved `06.6` (Phase `06` `Approved`); created cart line card & sticky summary panel, exported via `components/index.js`, implemented `/cart` with empty recovery, `"Load Sample Cart Preview"` toggle & `ToastNotification`, verified Vite transforms & zero-warning `npm run build` |
+| 2026-12-15 | `07.2` | Implemented global cart state via `CartContext.jsx` & `useCart.js` | `Completed` | Approved `07.1`; built `CartProvider` & `useCart()` (`buildCartItemKey`, `normalizeCartItemPayload`, `addItem`, `updateItemQuantity`, `removeItem`, `clearCart`, `totalItemsCount`, `uniqueItemsCount`); wrapped `App.jsx`; connected `CustomerLayout`, `BestSellersSection`, `ShopPage`, `CategoryPage`, `ProductDetailPage`, and `CartPage`; verified `npm run build`, Vite HTTP 200 transforms, SSR assertions & zero TS files |

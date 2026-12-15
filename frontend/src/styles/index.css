@@ -1,0 +1,141 @@
+@import "tailwindcss";
+
+@theme {
+  /* Canonical Brand Colours — Modern Indian Heritage */
+  --color-warm-cream: #F0E7D6;
+  --color-walnut-brown: #5A3E2B;
+  --color-sage-green: #87A96B;
+  --color-amber-glow: #D5851F;
+  --color-orange-red: #EA2E00;
+  --color-pure-white: #FFFFFF;
+
+  /* Controlled Hover & Tint Derivatives */
+  --color-warm-cream-dark: #E5D8C0;
+  --color-walnut-brown-dark: #432D1F;
+  --color-amber-glow-hover: #BD7318;
+  --color-orange-red-hover: #C82700;
+  --color-sage-green-tint: #EFF4EB;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-warm-cream text-walnut-brown font-sans antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+
+  ::selection {
+    background-color: #D5851F;
+    color: #FFFFFF;
+  }
+}
+
+/* Custom subtle heritage scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #F0E7D6;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: rgba(90, 62, 43, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(90, 62, 43, 0.55);
+}
+
+@layer components {
+  .heritage-container {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Semantic Surface Utilities */
+  .surface-cream {
+    @apply bg-warm-cream text-walnut-brown;
+  }
+
+  .surface-card {
+    @apply rounded-2xl border border-walnut-brown/12 bg-pure-white text-walnut-brown shadow-[0_6px_24px_-6px_rgba(90,62,43,0.10)];
+  }
+
+  .surface-sage {
+    @apply rounded-2xl border border-sage-green/35 bg-sage-green-tint text-walnut-brown;
+  }
+
+  .surface-walnut {
+    @apply bg-walnut-brown text-warm-cream;
+  }
+
+  /* Semantic Border & Focus Utilities */
+  .border-heritage {
+    @apply border border-walnut-brown/12;
+  }
+
+  .focus-heritage {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-glow/50 focus-visible:ring-offset-1;
+  }
+
+  /* Semantic State Badges */
+  .badge-fresh {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-sage-green/40 bg-sage-green-tint px-3 py-1 text-xs font-semibold text-walnut-brown;
+  }
+
+  .badge-offer {
+    @apply inline-flex items-center gap-1.5 rounded-full bg-amber-glow px-3 py-1 text-xs font-semibold text-pure-white transition-colors hover:bg-amber-glow-hover;
+  }
+
+  .badge-urgent {
+    @apply inline-flex items-center gap-1.5 rounded-full bg-orange-red px-3 py-1 text-xs font-semibold text-pure-white transition-colors hover:bg-orange-red-hover;
+  }
+
+  /* Semantic Typography System — Playfair Display & Inter */
+  .heading-hero {
+    @apply font-display text-[clamp(2rem,4.5vw,3.5rem)] font-bold leading-[1.12] tracking-[-0.02em] text-walnut-brown;
+  }
+
+  .heading-section {
+    @apply font-display text-2xl font-bold leading-tight tracking-tight text-walnut-brown sm:text-3xl lg:text-4xl;
+  }
+
+  .heading-card {
+    @apply font-display text-lg font-semibold leading-snug text-walnut-brown sm:text-xl;
+  }
+
+  .eyebrow-label {
+    @apply font-sans text-xs font-semibold uppercase tracking-[0.12em];
+  }
+
+  .body-lead {
+    @apply font-sans text-base font-normal leading-[1.65] text-walnut-brown/85 sm:text-lg;
+  }
+
+  .body-default {
+    @apply font-sans text-sm font-normal leading-[1.65] text-walnut-brown/85 sm:text-base;
+  }
+
+  .btn-text {
+    @apply font-sans text-sm font-semibold tracking-[0.01em];
+  }
+
+  .price-tabular {
+    @apply font-sans font-semibold tabular-nums text-walnut-brown;
+  }
+}
