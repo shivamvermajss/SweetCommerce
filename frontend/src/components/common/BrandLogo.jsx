@@ -25,10 +25,10 @@ const SIZE_STYLES = {
 
 function BrandCrestSvg({ className, variant }) {
   const isLight = variant === 'light';
-  const badgeFill = isLight ? '#F0E7D6' : '#F0E7D6';
-  const ringStroke = isLight ? '#D5851F' : '#5A3E2B';
-  const motifPrimary = '#D5851F';
-  const motifSecondary = '#5A3E2B';
+  const badgeFill = '#F4F1E8';
+  const ringStroke = isLight ? '#E8B87A' : '#2F3B24';
+  const motifPrimary = '#E8B87A';
+  const motifSecondary = '#2F3B24';
 
   return (
     <svg
@@ -100,7 +100,7 @@ export default function BrandLogo({
   const isLight = variant === 'light';
 
   const titleColorClass = isLight ? 'text-pure-white' : 'text-walnut-brown';
-  const taglineColorClass = isLight ? 'text-warm-cream/85' : 'text-amber-glow';
+  const taglineColorClass = isLight ? 'text-amber-glow' : 'text-sage-green';
 
   const content = (
     <span className={`inline-flex items-center ${sizeConfig.gap} ${className}`}>

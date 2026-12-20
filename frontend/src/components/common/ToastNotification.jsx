@@ -19,8 +19,8 @@ const TOAST_STYLES = {
     icon: AlertCircle,
   },
   warning: {
-    border: 'border-l-4 border-l-amber-glow border-amber-glow/35',
-    iconColor: 'text-amber-glow',
+    border: 'border-l-4 border-l-amber-glow border-amber-glow/45',
+    iconColor: 'text-walnut-brown',
     icon: AlertTriangle,
   },
   info: {

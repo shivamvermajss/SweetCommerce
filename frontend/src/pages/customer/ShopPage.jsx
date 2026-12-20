@@ -87,7 +87,7 @@ function ShopFilterControls({
             aria-pressed={selectedCategory === 'all'}
             className={`focus-heritage flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-2 text-left text-sm transition-colors ${
               selectedCategory === 'all'
-                ? 'bg-amber-glow font-semibold text-pure-white'
+                ? 'bg-walnut-brown font-semibold text-pure-white'
                 : 'text-walnut-brown/85 hover:bg-warm-cream hover:text-walnut-brown'
             }`}
           >
@@ -95,7 +95,7 @@ function ShopFilterControls({
             <span
               className={`rounded-full px-2 py-0.5 text-xs font-semibold tabular-nums ${
                 selectedCategory === 'all'
-                  ? 'bg-pure-white/20 text-pure-white'
+                  ? 'bg-amber-glow text-walnut-brown'
                   : 'bg-warm-cream text-walnut-brown/75'
               }`}
             >
@@ -114,7 +114,7 @@ function ShopFilterControls({
                 aria-pressed={isSelected}
                 className={`focus-heritage flex w-full cursor-pointer items-center justify-between rounded-xl px-3 py-2 text-left text-sm transition-colors ${
                   isSelected
-                    ? 'bg-amber-glow font-semibold text-pure-white'
+                    ? 'bg-walnut-brown font-semibold text-pure-white'
                     : 'text-walnut-brown/85 hover:bg-warm-cream hover:text-walnut-brown'
                 }`}
               >
@@ -122,7 +122,7 @@ function ShopFilterControls({
                 <span
                   className={`rounded-full px-2 py-0.5 text-xs font-semibold tabular-nums ${
                     isSelected
-                      ? 'bg-pure-white/20 text-pure-white'
+                      ? 'bg-amber-glow text-walnut-brown'
                       : 'bg-warm-cream text-walnut-brown/75'
                   }`}
                 >
@@ -150,8 +150,8 @@ function ShopFilterControls({
                 aria-pressed={isSelected}
                 className={`focus-heritage cursor-pointer rounded-xl border px-3 py-1.5 text-xs font-semibold transition-colors ${
                   isSelected
-                    ? 'border-amber-glow bg-amber-glow text-pure-white'
-                    : 'border-walnut-brown/20 bg-warm-cream/45 text-walnut-brown hover:border-amber-glow hover:bg-warm-cream'
+                    ? 'border-amber-glow bg-amber-glow text-walnut-brown'
+                    : 'border-walnut-brown/20 bg-warm-cream/45 text-walnut-brown hover:border-sage-green hover:bg-warm-cream'
                 }`}
               >
                 {option.label}
@@ -166,7 +166,7 @@ function ShopFilterControls({
         <h3 className="font-display text-base font-semibold text-walnut-brown">
           Availability
         </h3>
-        <label className="mt-3 flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-walnut-brown/15 bg-warm-cream/40 px-3.5 py-2.5 transition-colors hover:border-amber-glow/50">
+        <label className="mt-3 flex cursor-pointer items-center justify-between gap-3 rounded-xl border border-walnut-brown/15 bg-warm-cream/40 px-3.5 py-2.5 transition-colors hover:border-sage-green/60">
           <span className="flex items-center gap-2.5 text-sm font-medium text-walnut-brown">
             <span
               className={`inline-flex h-5 w-5 items-center justify-center rounded-md border transition-colors ${
@@ -453,9 +453,9 @@ export function ShopPage({
           </div>
 
           {isShowingPlaceholders && (
-            <div className="mt-6 flex items-start gap-2.5 rounded-xl border border-amber-glow/30 bg-warm-cream/65 px-4 py-3 text-xs font-medium text-walnut-brown/85 sm:items-center">
+            <div className="mt-6 flex items-start gap-2.5 rounded-xl border border-sage-green/35 bg-sage-surface/40 px-4 py-3 text-xs font-medium text-walnut-brown/85 sm:items-center">
               <Info
-                className="mt-0.5 h-4 w-4 shrink-0 text-amber-glow sm:mt-0"
+                className="mt-0.5 h-4 w-4 shrink-0 text-sage-green sm:mt-0"
                 aria-hidden="true"
               />
               <span>
@@ -546,7 +546,7 @@ export function ShopPage({
                     >
                       <span>Filters</span>
                       {activeFilterCount > 0 && (
-                        <span className="ml-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-amber-glow px-1.5 text-[11px] font-bold text-pure-white">
+                        <span className="ml-1 inline-flex h-5 min-w-5 items-center justify-center rounded-full bg-amber-glow px-1.5 text-[11px] font-bold text-walnut-brown">
                           {activeFilterCount}
                         </span>
                       )}
@@ -616,7 +616,7 @@ export function ShopPage({
                     <button
                       type="button"
                       onClick={handleResetFilters}
-                      className="focus-heritage inline-flex cursor-pointer items-center gap-1 rounded font-semibold text-amber-glow transition-colors hover:text-walnut-brown"
+                      className="focus-heritage inline-flex cursor-pointer items-center gap-1 rounded font-semibold text-sage-green transition-colors hover:text-walnut-brown"
                     >
                       <RotateCcw className="h-3 w-3" aria-hidden="true" />
                       <span>Reset all filters</span>

@@ -12,17 +12,24 @@ export const ALTERNATIVE_TAGLINE = 'Har Mithaas Mein Apnapan.';
 
 export const SUPPORTING_MESSAGE =
   'Traditional Indian Sweets | Freshness | Quality | Happiness';
-export const DESIGN_DIRECTION = 'Modern Indian Heritage';
+export const DESIGN_DIRECTION = 'Modern Indian Heritage — Organic Matcha Aesthetic';
 export const LOCATION_SUMMARY =
   'Near Chunar Tehsil / Kachari, Chunar, Mirzapur, Uttar Pradesh';
 
 export const BRAND_COLORS = {
-  warmCream: '#F0E7D6',
-  walnutBrown: '#5A3E2B',
-  sageGreen: '#87A96B',
-  amberGlow: '#D5851F',
+  warmCream: '#F4F1E8',
+  bgCanvas: '#F4F1E8',
+  sageSurface: '#C9D6A3',
+  matchaSurface: '#C9D6A3',
+  sageGreen: '#6B8F47',
+  matchaSecondary: '#6B8F47',
+  amberGlow: '#E8B87A',
+  honeyAccent: '#E8B87A',
+  walnutBrown: '#2F3B24',
+  forestInk: '#2F3B24',
   orangeRed: '#EA2E00',
   pureWhite: '#FFFFFF',
+  surfaceWhite: '#FFFFFF',
 };
 
 const BRAND_CONFIG = {

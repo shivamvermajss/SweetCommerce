@@ -17,7 +17,7 @@ const WHY_CHOOSE_US_HIGHLIGHTS = [
     description:
       'Classic Indian recipes crafted to honour authentic regional flavours.',
     icon: Sparkles,
-    badgeClasses: 'border-amber-glow/30 bg-amber-glow/12 text-amber-glow',
+    badgeClasses: 'border-amber-glow/55 bg-amber-glow/25 text-walnut-brown',
     accentDot: 'bg-amber-glow',
   },
   {
@@ -26,7 +26,7 @@ const WHY_CHOOSE_US_HIGHLIGHTS = [
     description:
       'Prepared with care, pure vegetarian standards, and transparent shelf-life guidance.',
     icon: Leaf,
-    badgeClasses: 'border-sage-green/40 bg-sage-green-tint text-sage-green',
+    badgeClasses: 'border-sage-green/40 bg-sage-surface/55 text-walnut-brown',
     accentDot: 'bg-sage-green',
   },
   {
@@ -35,7 +35,7 @@ const WHY_CHOOSE_US_HIGHLIGHTS = [
     description:
       'Hygienic, secure sweet boxes designed to preserve freshness during transit and gifting.',
     icon: PackageCheck,
-    badgeClasses: 'border-amber-glow/30 bg-amber-glow/12 text-amber-glow',
+    badgeClasses: 'border-amber-glow/55 bg-amber-glow/25 text-walnut-brown',
     accentDot: 'bg-amber-glow',
   },
   {
@@ -44,7 +44,7 @@ const WHY_CHOOSE_US_HIGHLIGHTS = [
     description:
       'Browse categories, choose exact weight packs (250g, 500g, 1kg), and order in minutes.',
     icon: ShoppingBag,
-    badgeClasses: 'border-sage-green/40 bg-sage-green-tint text-sage-green',
+    badgeClasses: 'border-sage-green/40 bg-sage-surface/55 text-walnut-brown',
     accentDot: 'bg-sage-green',
   },
   {
@@ -53,7 +53,7 @@ const WHY_CHOOSE_US_HIGHLIGHTS = [
     description:
       'Doorstep delivery across owner-approved serviceable areas in Chunar, Mirzapur.',
     icon: Truck,
-    badgeClasses: 'border-amber-glow/30 bg-amber-glow/12 text-amber-glow',
+    badgeClasses: 'border-amber-glow/55 bg-amber-glow/25 text-walnut-brown',
     accentDot: 'bg-amber-glow',
   },
   {
@@ -62,7 +62,7 @@ const WHY_CHOOSE_US_HIGHLIGHTS = [
     description:
       'Order online ahead of time and collect freshly packed boxes at our Chunar counter with zero delivery fee.',
     icon: Store,
-    badgeClasses: 'border-sage-green/40 bg-sage-green-tint text-sage-green',
+    badgeClasses: 'border-sage-green/40 bg-sage-surface/55 text-walnut-brown',
     accentDot: 'bg-sage-green',
   },
 ];
@@ -114,11 +114,11 @@ export function WhyChooseUsSection({
                   delay: prefersReducedMotion ? 0 : Math.min(index * 0.06, 0.3),
                   ease: 'easeOut',
                 }}
-                className="flex h-full flex-col rounded-2xl border border-walnut-brown/15 bg-pure-white p-6 shadow-[0_6px_22px_-8px_rgba(90,62,43,0.10)] transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-glow/45 hover:shadow-[0_14px_28px_-10px_rgba(90,62,43,0.14)]"
+                className="flex h-full flex-col rounded-2xl border border-walnut-brown/15 bg-pure-white p-6 shadow-[0_6px_22px_-8px_rgba(47,59,36,0.10)] transition-all duration-200 hover:-translate-y-0.5 hover:border-sage-green/50 hover:shadow-[0_14px_28px_-10px_rgba(47,59,36,0.14)]"
               >
                 <div className="flex items-center justify-between gap-3">
                   <span
-                    className={`inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border ${item.badgeClasses || 'border-amber-glow/30 bg-amber-glow/12 text-amber-glow'}`}
+                    className={`inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border ${item.badgeClasses || 'border-amber-glow/55 bg-amber-glow/25 text-walnut-brown'}`}
                   >
                     <IconComponent className="h-5 w-5" aria-hidden="true" />
                   </span>

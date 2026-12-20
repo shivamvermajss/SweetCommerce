@@ -1,6 +1,6 @@
 const BADGE_VARIANTS = {
-  sage: 'border border-sage-green/40 bg-sage-green-tint text-walnut-brown',
-  amber: 'border border-amber-glow/40 bg-amber-glow/15 text-walnut-brown',
+  sage: 'border border-sage-green/40 bg-sage-surface/55 text-walnut-brown',
+  amber: 'border border-amber-glow/65 bg-amber-glow/25 text-walnut-brown',
   urgent: 'border border-orange-red bg-orange-red text-pure-white',
   walnut: 'border border-walnut-brown bg-walnut-brown text-warm-cream',
   cream: 'border border-walnut-brown/20 bg-warm-cream text-walnut-brown',

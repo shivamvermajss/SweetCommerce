@@ -28,7 +28,7 @@ export function EmptyState({
     <div
       className={`surface-card mx-auto flex w-full max-w-lg flex-col items-center px-6 py-10 text-center ${className}`.trim()}
     >
-      <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-warm-cream text-amber-glow">
+      <div className="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-sage-surface/55 text-walnut-brown">
         {renderIcon()}
       </div>
 

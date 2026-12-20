@@ -26,7 +26,7 @@ const OCCASION_COLLECTIONS = [
     to: getCategoryPath('gift-boxes'),
     icon: Heart,
     topBarClass: 'bg-amber-glow',
-    iconClasses: 'border-amber-glow/30 bg-pure-white text-amber-glow',
+    iconClasses: 'border-amber-glow/55 bg-amber-glow/25 text-walnut-brown',
   },
   {
     key: 'festivals',
@@ -37,7 +37,7 @@ const OCCASION_COLLECTIONS = [
     to: getCategoryPath('special-collections'),
     icon: Sparkles,
     topBarClass: 'bg-sage-green',
-    iconClasses: 'border-sage-green/40 bg-sage-green-tint text-sage-green',
+    iconClasses: 'border-sage-green/40 bg-sage-surface/55 text-walnut-brown',
   },
   {
     key: 'family-celebrations',
@@ -48,7 +48,7 @@ const OCCASION_COLLECTIONS = [
     to: CUSTOMER_ROUTES.SHOP,
     icon: Users,
     topBarClass: 'bg-amber-glow',
-    iconClasses: 'border-amber-glow/30 bg-pure-white text-amber-glow',
+    iconClasses: 'border-amber-glow/55 bg-amber-glow/25 text-walnut-brown',
   },
   {
     key: 'gift-collections',
@@ -59,7 +59,7 @@ const OCCASION_COLLECTIONS = [
     to: getCategoryPath('gift-boxes'),
     icon: Gift,
     topBarClass: 'bg-sage-green',
-    iconClasses: 'border-sage-green/40 bg-sage-green-tint text-sage-green',
+    iconClasses: 'border-sage-green/40 bg-sage-surface/55 text-walnut-brown',
   },
 ];
 
@@ -116,7 +116,7 @@ export function SpecialOccasionsSection({
               >
                 <Link
                   to={occasion.to || CUSTOMER_ROUTES.SHOP}
-                  className="focus-heritage group relative flex h-full flex-col overflow-hidden rounded-2xl border border-walnut-brown/15 bg-warm-cream/45 shadow-[0_6px_22px_-8px_rgba(90,62,43,0.10)] transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-glow/55 hover:bg-pure-white hover:shadow-[0_14px_30px_-10px_rgba(90,62,43,0.16)]"
+                  className="focus-heritage group relative flex h-full flex-col overflow-hidden rounded-2xl border border-walnut-brown/15 bg-warm-cream/45 shadow-[0_6px_22px_-8px_rgba(47,59,36,0.10)] transition-all duration-200 hover:-translate-y-0.5 hover:border-sage-green/55 hover:bg-pure-white hover:shadow-[0_14px_30px_-10px_rgba(47,59,36,0.16)]"
                 >
                   {/* Top Heritage Accent Bar */}
                   <span
@@ -127,7 +127,7 @@ export function SpecialOccasionsSection({
                   <div className="flex flex-1 flex-col p-6">
                     <div className="flex items-center justify-between gap-2">
                       <span
-                        className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border shadow-2xs ${occasion.iconClasses || 'border-amber-glow/30 bg-pure-white text-amber-glow'}`}
+                        className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border shadow-2xs ${occasion.iconClasses || 'border-amber-glow/55 bg-amber-glow/25 text-walnut-brown'}`}
                       >
                         <IconComponent className="h-5 w-5" aria-hidden="true" />
                       </span>
@@ -139,7 +139,7 @@ export function SpecialOccasionsSection({
                       )}
                     </div>
 
-                    <h3 className="heading-card mt-4 transition-colors group-hover:text-amber-glow">
+                    <h3 className="heading-card mt-4 transition-colors group-hover:text-sage-green">
                       {occasion.title}
                     </h3>
 
@@ -147,7 +147,7 @@ export function SpecialOccasionsSection({
                       {occasion.description}
                     </p>
 
-                    <div className="mt-5 inline-flex items-center gap-1.5 border-t border-walnut-brown/10 pt-4 text-xs font-semibold text-amber-glow transition-colors group-hover:text-walnut-brown">
+                    <div className="mt-5 inline-flex items-center gap-1.5 border-t border-walnut-brown/10 pt-4 text-xs font-semibold text-sage-green transition-colors group-hover:text-walnut-brown">
                       <span>Explore Collection</span>
                       <ArrowRight
                         className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
@@ -173,7 +173,7 @@ export function SpecialOccasionsSection({
           className="mt-10 flex flex-col items-start justify-between gap-4 rounded-2xl border border-walnut-brown/15 bg-warm-cream/65 px-5 py-5 sm:flex-row sm:items-center sm:px-7"
         >
           <div className="flex items-start gap-3.5">
-            <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-amber-glow/30 bg-pure-white text-amber-glow shadow-2xs">
+            <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-sage-green/35 bg-pure-white text-sage-green shadow-2xs">
               <Store className="h-5 w-5" aria-hidden="true" />
             </span>
             <div>

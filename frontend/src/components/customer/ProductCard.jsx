@@ -67,7 +67,7 @@ export function ProductCard({ product = {}, onAddToCart, className = '' }) {
           />
         ) : (
           <div className="flex h-full w-full flex-col items-center justify-center gap-2 bg-warm-cream px-4 text-center">
-            <span className="flex h-12 w-12 items-center justify-center rounded-full bg-pure-white text-amber-glow shadow-xs">
+            <span className="flex h-12 w-12 items-center justify-center rounded-full bg-pure-white text-sage-green shadow-xs">
               <Store className="h-6 w-6" aria-hidden="true" />
             </span>
             <span className="font-sans text-[11px] font-medium text-walnut-brown/65">
@@ -92,8 +92,8 @@ export function ProductCard({ product = {}, onAddToCart, className = '' }) {
             <Badge
               variant="amber"
               size="sm"
-              className="bg-pure-white/95 backdrop-blur-xs"
-              icon={<Sparkles className="h-3 w-3 text-amber-glow" aria-hidden="true" />}
+              className="backdrop-blur-xs"
+              icon={<Sparkles className="h-3 w-3 text-walnut-brown" aria-hidden="true" />}
             >
               Featured
             </Badge>
@@ -115,7 +115,7 @@ export function ProductCard({ product = {}, onAddToCart, className = '' }) {
         <div className="flex items-start justify-between gap-2">
           <Link
             to={productHref}
-            className="focus-heritage rounded-sm transition-colors hover:text-amber-glow"
+            className="focus-heritage rounded-sm transition-colors hover:text-sage-green"
           >
             <h3 className="heading-card line-clamp-1">{product.name}</h3>
           </Link>

@@ -99,9 +99,9 @@ export function BestSellersSection({
 
         {/* Placeholder Transparency Disclosure */}
         {isShowingPlaceholders && (
-          <div className="mx-auto mt-5 flex max-w-2xl items-center justify-center gap-2 rounded-xl border border-amber-glow/30 bg-warm-cream/60 px-4 py-2.5 text-center text-xs font-medium text-walnut-brown/85">
+          <div className="mx-auto mt-5 flex max-w-2xl items-center justify-center gap-2 rounded-xl border border-sage-green/35 bg-sage-surface/40 px-4 py-2.5 text-center text-xs font-medium text-walnut-brown/85">
             <Info
-              className="h-4 w-4 shrink-0 text-amber-glow"
+              className="h-4 w-4 shrink-0 text-sage-green"
               aria-hidden="true"
             />
             <span>

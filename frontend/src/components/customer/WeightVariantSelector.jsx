@@ -86,14 +86,14 @@ export function WeightVariantSelector({
               aria-pressed={isSelected}
               className={`focus-heritage rounded-lg border px-2.5 py-1 text-xs font-semibold transition-colors ${
                 isSelected
-                  ? 'cursor-pointer border-amber-glow bg-amber-glow text-pure-white'
+                  ? 'cursor-pointer border-amber-glow bg-amber-glow text-walnut-brown'
                   : !variantAvailable
                     ? `border-walnut-brown/15 bg-warm-cream/60 text-walnut-brown/45 line-through ${
                         isDisabled
                           ? 'cursor-not-allowed opacity-65'
                           : 'cursor-pointer hover:border-walnut-brown/30'
                       }`
-                    : 'cursor-pointer border-walnut-brown/20 bg-warm-cream/65 text-walnut-brown hover:border-amber-glow'
+                    : 'cursor-pointer border-walnut-brown/20 bg-warm-cream/65 text-walnut-brown hover:border-amber-glow hover:bg-amber-glow/15'
               }`}
             >
               {label}
@@ -138,7 +138,7 @@ export function WeightVariantSelector({
             aria-pressed={isSelected}
             className={`focus-heritage flex flex-col items-start justify-between rounded-xl border px-3.5 py-2.5 text-left transition-all ${
               isSelected
-                ? 'cursor-pointer border-amber-glow bg-amber-glow/12 text-walnut-brown ring-2 ring-amber-glow/55'
+                ? 'cursor-pointer border-amber-glow bg-amber-glow/25 text-walnut-brown ring-2 ring-amber-glow/75'
                 : !variantAvailable
                   ? 'cursor-not-allowed border-walnut-brown/15 bg-warm-cream/55 text-walnut-brown/50 opacity-75'
                   : 'cursor-pointer border-walnut-brown/20 bg-pure-white text-walnut-brown hover:border-amber-glow hover:bg-warm-cream/40'

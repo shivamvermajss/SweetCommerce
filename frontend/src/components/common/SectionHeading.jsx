@@ -15,7 +15,7 @@ export function SectionHeading({
       className={`${isLeft ? 'text-left' : 'text-center'} ${className}`.trim()}
     >
       {eyebrow && (
-        <p className="eyebrow-label text-amber-glow">{eyebrow}</p>
+        <p className="eyebrow-label text-sage-green">{eyebrow}</p>
       )}
 
       {title && <h2 className="heading-section mt-1.5">{title}</h2>}

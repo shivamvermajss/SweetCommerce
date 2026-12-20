@@ -208,14 +208,14 @@ export function CategoryPage({
           >
             <Link
               to={CUSTOMER_ROUTES.HOME}
-              className="focus-heritage rounded transition-colors hover:text-amber-glow"
+              className="focus-heritage rounded transition-colors hover:text-sage-green"
             >
               Home
             </Link>
             <ChevronRight className="h-3.5 w-3.5 text-walnut-brown/45" aria-hidden="true" />
             <Link
               to={CUSTOMER_ROUTES.SHOP}
-              className="focus-heritage rounded transition-colors hover:text-amber-glow"
+              className="focus-heritage rounded transition-colors hover:text-sage-green"
             >
               Our Sweets
             </Link>
@@ -231,7 +231,7 @@ export function CategoryPage({
           {/* Category Title & Count */}
           <div className="flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
             <div>
-              <p className="eyebrow-label text-amber-glow">
+              <p className="eyebrow-label text-sage-green">
                 Category Collection &bull; Chunar, Mirzapur
               </p>
               <h1 className="heading-section mt-1.5">{activeCategory.name}</h1>
@@ -253,9 +253,9 @@ export function CategoryPage({
 
           {/* Placeholder Disclosure Note */}
           {isShowingPlaceholders && (
-            <div className="mt-6 flex items-start gap-2.5 rounded-xl border border-amber-glow/30 bg-warm-cream/65 px-4 py-3 text-xs font-medium text-walnut-brown/85 sm:items-center">
+            <div className="mt-6 flex items-start gap-2.5 rounded-xl border border-sage-green/35 bg-sage-surface/40 px-4 py-3 text-xs font-medium text-walnut-brown/85 sm:items-center">
               <Info
-                className="mt-0.5 h-4 w-4 shrink-0 text-amber-glow sm:mt-0"
+                className="mt-0.5 h-4 w-4 shrink-0 text-sage-green sm:mt-0"
                 aria-hidden="true"
               />
               <span>
@@ -273,7 +273,7 @@ export function CategoryPage({
           >
             <Link
               to={CUSTOMER_ROUTES.SHOP}
-              className="focus-heritage shrink-0 rounded-full border border-walnut-brown/20 bg-warm-cream/60 px-3.5 py-1.5 text-xs font-semibold text-walnut-brown transition-colors hover:border-amber-glow hover:bg-warm-cream"
+              className="focus-heritage shrink-0 rounded-full border border-walnut-brown/20 bg-warm-cream/60 px-3.5 py-1.5 text-xs font-semibold text-walnut-brown transition-colors hover:border-sage-green hover:bg-warm-cream"
             >
               All Sweets
             </Link>
@@ -290,8 +290,8 @@ export function CategoryPage({
                   aria-current={isCurrent ? 'page' : undefined}
                   className={`focus-heritage shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-semibold transition-colors ${
                     isCurrent
-                      ? 'border-amber-glow bg-amber-glow text-pure-white shadow-2xs'
-                      : 'border-walnut-brown/15 bg-pure-white text-walnut-brown hover:border-amber-glow hover:text-amber-glow'
+                      ? 'border-amber-glow bg-amber-glow text-walnut-brown shadow-2xs'
+                      : 'border-walnut-brown/15 bg-pure-white text-walnut-brown hover:border-sage-green hover:text-sage-green'
                   }`}
                 >
                   {category.name}
@@ -308,7 +308,7 @@ export function CategoryPage({
           {/* Availability & Sorting Toolbar */}
           <div className="surface-card flex flex-col justify-between gap-4 p-4 sm:flex-row sm:items-center sm:p-5">
             <div className="flex flex-wrap items-center gap-3">
-              <label className="inline-flex cursor-pointer items-center gap-2.5 rounded-xl border border-walnut-brown/15 bg-warm-cream/45 px-3.5 py-2 text-sm font-medium text-walnut-brown transition-colors hover:border-amber-glow/50">
+              <label className="inline-flex cursor-pointer items-center gap-2.5 rounded-xl border border-walnut-brown/15 bg-warm-cream/45 px-3.5 py-2 text-sm font-medium text-walnut-brown transition-colors hover:border-sage-green/60">
                 <span
                   className={`inline-flex h-5 w-5 items-center justify-center rounded-md border transition-colors ${
                     inStockOnly
@@ -344,7 +344,7 @@ export function CategoryPage({
                 <button
                   type="button"
                   onClick={handleResetControls}
-                  className="focus-heritage inline-flex cursor-pointer items-center gap-1 rounded text-xs font-semibold text-amber-glow transition-colors hover:text-walnut-brown"
+                  className="focus-heritage inline-flex cursor-pointer items-center gap-1 rounded text-xs font-semibold text-sage-green transition-colors hover:text-walnut-brown"
                 >
                   <RotateCcw className="h-3 w-3" aria-hidden="true" />
                   <span>Reset</span>

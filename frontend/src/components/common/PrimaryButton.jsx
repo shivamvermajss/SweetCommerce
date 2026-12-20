@@ -6,7 +6,11 @@ import { LoadingSpinner } from './LoadingSpinner.jsx';
 
 const PRIMARY_VARIANTS = {
   amber:
-    'bg-amber-glow text-pure-white hover:bg-amber-glow-hover active:bg-amber-glow-hover shadow-sm',
+    'bg-walnut-brown text-pure-white hover:bg-forest-moss-hover active:bg-walnut-brown-dark shadow-sm',
+  moss:
+    'bg-walnut-brown text-pure-white hover:bg-forest-moss-hover active:bg-walnut-brown-dark shadow-sm',
+  honey:
+    'bg-amber-glow text-walnut-brown hover:bg-amber-glow-hover active:bg-amber-glow-hover shadow-sm',
   urgent:
     'bg-orange-red text-pure-white hover:bg-orange-red-hover active:bg-orange-red-hover shadow-sm',
 };

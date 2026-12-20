@@ -7,6 +7,7 @@ const SIZE_CLASSES = {
 };
 
 const TONE_CLASSES = {
+  sage: 'text-sage-green',
   amber: 'text-amber-glow',
   walnut: 'text-walnut-brown',
   white: 'text-pure-white',
@@ -21,11 +22,11 @@ export function LoadingSpinner({
   label = 'Loading...',
   showLabel = false,
   fullScreen = false,
-  tone = 'amber',
+  tone = 'sage',
   className = '',
 }) {
   const iconSize = SIZE_CLASSES[size] || SIZE_CLASSES.md;
-  const iconTone = TONE_CLASSES[tone] || TONE_CLASSES.amber;
+  const iconTone = TONE_CLASSES[tone] || TONE_CLASSES.sage;
 
   const spinnerContent = (
     <div

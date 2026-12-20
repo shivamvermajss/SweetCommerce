@@ -6,6 +6,7 @@ import {
   Home,
   Info,
   LogIn,
+  LogOut,
   MapPin,
   Menu,
   PackageSearch,
@@ -14,12 +15,27 @@ import {
   ShoppingBag,
   Sparkles,
   Truck,
-  UserCheck,
+  User,
   UserPlus,
   X,
 } from 'lucide-react';
+import { useAuth } from '../../hooks/useAuth.js';
 import { CUSTOMER_ROUTES } from '../../routes/routePaths.js';
 import BrandLogo from '../common/BrandLogo.jsx';
+
+function getUserInitials(name = '') {
+  const parts = String(name ?? '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (parts.length === 0) {
+    return 'U';
+  }
+  if (parts.length === 1) {
+    return parts[0].charAt(0).toUpperCase();
+  }
+  return `${parts[0].charAt(0)}${parts[parts.length - 1].charAt(0)}`.toUpperCase();
+}
 
 const MOBILE_NAV_LINKS = [
   {
@@ -53,19 +69,36 @@ const MOBILE_NAV_LINKS = [
 export function MobileNavbar({
   cartCount = 0,
   onOpenCart,
-  currentUser = null,
+  currentUser,
 }) {
   const navigate = useNavigate();
   const location = useLocation();
+  const { user: authUser, isAuthenticated, logout } = useAuth();
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
   const [searchQuery, setSearchQuery] = useState('');
   const inlineSearchInputRef = useRef(null);
 
+  const resolvedUser =
+    currentUser !== undefined
+      ? currentUser
+      : isAuthenticated
+        ? authUser
+        : null;
+  const isSignedIn = Boolean(resolvedUser);
+  const displayName = resolvedUser?.fullName || resolvedUser?.name || '';
+  const initials = getUserInitials(displayName);
+
   const normalizedCount = Math.max(0, Number(cartCount) || 0);
   const badgeCountText = normalizedCount > 99 ? '99+' : String(normalizedCount);
 
   const closeDrawer = () => setIsDrawerOpen(false);
+
+  const handleSignOut = () => {
+    closeDrawer();
+    logout();
+    navigate(CUSTOMER_ROUTES.HOME);
+  };
 
   // Close transient overlays on navigation
   useEffect(() => {
@@ -131,16 +164,12 @@ export function MobileNavbar({
   };
 
   const cartTriggerClasses =
-    'focus-heritage relative inline-flex h-11 min-w-11 cursor-pointer items-center justify-center rounded-xl border border-walnut-brown/15 bg-warm-cream/75 px-2.5 text-walnut-brown transition-colors duration-150 hover:border-amber-glow hover:bg-warm-cream';
+    'focus-heritage relative inline-flex h-10 min-w-11 cursor-pointer items-center justify-center gap-1.5 rounded-full bg-walnut-brown px-3 text-pure-white shadow-xs transition-colors duration-150 hover:bg-forest-moss-hover';
 
   const cartTriggerInner = (
     <>
-      <ShoppingBag className="h-5 w-5 text-walnut-brown" aria-hidden="true" />
-      <span
-        className={`absolute -right-1 -top-1 inline-flex min-w-[1.25rem] items-center justify-center rounded-full px-1 py-0.5 text-[10px] font-bold leading-none tabular-nums text-pure-white shadow-xs ${
-          normalizedCount > 0 ? 'bg-orange-red' : 'bg-amber-glow'
-        }`}
-      >
+      <ShoppingBag className="h-4 w-4 text-pure-white" aria-hidden="true" />
+      <span className="inline-flex min-w-[1.25rem] items-center justify-center rounded-full bg-amber-glow px-1.5 py-0.5 text-[11px] font-bold leading-none tabular-nums text-walnut-brown">
         {badgeCountText}
       </span>
     </>
@@ -149,7 +178,7 @@ export function MobileNavbar({
   return (
     <>
       {/* Top Sticky Mobile Header Bar */}
-      <header className="sticky top-0 z-40 w-full border-b border-walnut-brown/12 bg-pure-white/95 shadow-[0_4px_20px_-8px_rgba(90,62,43,0.10)] backdrop-blur-md lg:hidden">
+      <header className="sticky top-0 z-40 w-full border-b border-walnut-brown/12 bg-pure-white/95 shadow-[0_4px_20px_-8px_rgba(47,59,36,0.10)] backdrop-blur-md lg:hidden">
         <div className="mx-auto flex h-16 w-full items-center justify-between gap-2 px-3 sm:px-6">
           {/* Left: Drawer Trigger + Compact Brand Crest */}
           <div className="flex min-w-0 items-center gap-2">
@@ -159,7 +188,7 @@ export function MobileNavbar({
               aria-label="Open navigation menu"
               aria-expanded={isDrawerOpen}
               aria-controls="mobile-navigation-drawer"
-              className="focus-heritage inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-walnut-brown/15 bg-warm-cream/60 text-walnut-brown transition-colors hover:border-amber-glow hover:bg-warm-cream"
+              className="focus-heritage inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-walnut-brown/15 bg-warm-cream/60 text-walnut-brown transition-colors hover:border-sage-green hover:bg-warm-cream"
             >
               <Menu className="h-5 w-5" aria-hidden="true" />
             </button>
@@ -174,8 +203,26 @@ export function MobileNavbar({
             </div>
           </div>
 
-          {/* Right: Inline Search Toggle + Cart Button */}
+          {/* Right: Account Shortcut + Inline Search Toggle + Cart Button */}
           <div className="flex shrink-0 items-center gap-2">
+            {!isSignedIn ? (
+              <Link
+                to={CUSTOMER_ROUTES.LOGIN}
+                aria-label="Sign in to your account"
+                className="focus-heritage inline-flex h-11 w-11 items-center justify-center rounded-xl border border-walnut-brown/15 bg-pure-white text-walnut-brown transition-colors duration-150 hover:border-sage-green hover:text-sage-green"
+              >
+                <User className="h-5 w-5" aria-hidden="true" />
+              </Link>
+            ) : (
+              <Link
+                to={CUSTOMER_ROUTES.ACCOUNT}
+                aria-label="My Account"
+                className="focus-heritage inline-flex h-11 w-11 items-center justify-center rounded-xl border border-sage-green/50 bg-sage-surface/65 text-xs font-bold text-walnut-brown transition-colors duration-150 hover:border-sage-green"
+              >
+                {initials}
+              </Link>
+            )}
+
             <button
               type="button"
               onClick={() => setIsSearchOpen((prev) => !prev)}
@@ -186,8 +233,8 @@ export function MobileNavbar({
               aria-controls="mobile-inline-search"
               className={`focus-heritage inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-xl border transition-colors duration-150 ${
                 isSearchOpen
-                  ? 'border-amber-glow bg-amber-glow/12 text-amber-glow'
-                  : 'border-walnut-brown/15 bg-pure-white text-walnut-brown hover:border-amber-glow hover:text-amber-glow'
+                  ? 'border-sage-green bg-sage-surface/40 text-walnut-brown'
+                  : 'border-walnut-brown/15 bg-pure-white text-walnut-brown hover:border-sage-green hover:text-sage-green'
               }`}
             >
               {isSearchOpen ? (
@@ -234,7 +281,7 @@ export function MobileNavbar({
                 onSubmit={handleSearchSubmit}
                 className="mx-auto flex items-center gap-2 px-3 py-2.5 sm:px-6"
               >
-                <div className="relative flex h-11 flex-1 items-center rounded-xl border border-walnut-brown/20 bg-pure-white focus-within:border-amber-glow focus-within:ring-2 focus-within:ring-amber-glow/50">
+                <div className="relative flex h-11 flex-1 items-center rounded-xl border border-walnut-brown/20 bg-pure-white focus-within:border-sage-green focus-within:ring-2 focus-within:ring-sage-green/35">
                   <Search
                     className="pointer-events-none ml-3.5 h-4 w-4 shrink-0 text-walnut-brown/55"
                     aria-hidden="true"
@@ -251,7 +298,7 @@ export function MobileNavbar({
                 </div>
                 <button
                   type="submit"
-                  className="focus-heritage inline-flex h-11 shrink-0 cursor-pointer items-center justify-center rounded-xl bg-amber-glow px-4 text-sm font-semibold text-pure-white transition-colors hover:bg-amber-glow/90"
+                  className="focus-heritage inline-flex h-11 shrink-0 cursor-pointer items-center justify-center rounded-xl bg-walnut-brown px-4 text-sm font-semibold text-pure-white transition-colors hover:bg-forest-moss-hover"
                 >
                   Search
                 </button>
@@ -286,7 +333,7 @@ export function MobileNavbar({
               animate={{ x: 0 }}
               exit={{ x: '-100%' }}
               transition={{ type: 'spring', stiffness: 360, damping: 36 }}
-              className="relative z-10 flex h-full w-[min(86vw,340px)] flex-col bg-pure-white shadow-[0_24px_60px_-12px_rgba(90,62,43,0.35)]"
+              className="relative z-10 flex h-full w-[min(86vw,340px)] flex-col bg-pure-white shadow-[0_24px_60px_-12px_rgba(47,59,36,0.35)]"
             >
               {/* Drawer Header */}
               <div className="flex items-center justify-between gap-3 border-b border-walnut-brown/12 bg-warm-cream/45 px-4 py-3.5">
@@ -302,7 +349,7 @@ export function MobileNavbar({
                   type="button"
                   onClick={closeDrawer}
                   aria-label="Close navigation menu"
-                  className="focus-heritage inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-walnut-brown/15 bg-pure-white text-walnut-brown transition-colors hover:border-amber-glow hover:text-amber-glow"
+                  className="focus-heritage inline-flex h-11 w-11 shrink-0 cursor-pointer items-center justify-center rounded-xl border border-walnut-brown/15 bg-pure-white text-walnut-brown transition-colors hover:border-sage-green hover:text-sage-green"
                 >
                   <X className="h-5 w-5" aria-hidden="true" />
                 </button>
@@ -316,7 +363,7 @@ export function MobileNavbar({
                   onSubmit={handleSearchSubmit}
                   className="mb-5 flex items-center gap-2"
                 >
-                  <div className="relative flex h-11 flex-1 items-center rounded-xl border border-walnut-brown/20 bg-warm-cream/40 focus-within:border-amber-glow focus-within:bg-pure-white focus-within:ring-2 focus-within:ring-amber-glow/50">
+                  <div className="relative flex h-11 flex-1 items-center rounded-xl border border-walnut-brown/20 bg-warm-cream/40 focus-within:border-sage-green focus-within:bg-pure-white focus-within:ring-2 focus-within:ring-sage-green/35">
                     <input
                       type="search"
                       value={searchQuery}
@@ -328,7 +375,7 @@ export function MobileNavbar({
                     <button
                       type="submit"
                       aria-label="Submit menu search"
-                      className="focus-heritage absolute right-1.5 inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg text-walnut-brown/75 transition-colors hover:bg-warm-cream hover:text-amber-glow"
+                      className="focus-heritage absolute right-1.5 inline-flex h-8 w-8 cursor-pointer items-center justify-center rounded-lg text-walnut-brown/75 transition-colors hover:bg-warm-cream hover:text-sage-green"
                     >
                       <Search className="h-4 w-4" aria-hidden="true" />
                     </button>
@@ -352,13 +399,13 @@ export function MobileNavbar({
                             className={({ isActive }) =>
                               `focus-heritage flex min-h-11 items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm transition-colors duration-150 ${
                                 isActive
-                                  ? 'border-l-4 border-amber-glow bg-warm-cream font-semibold text-walnut-brown'
-                                  : 'font-medium text-walnut-brown/85 hover:bg-warm-cream/60 hover:text-amber-glow'
+                                  ? 'border-l-4 border-sage-green bg-sage-surface/40 font-semibold text-walnut-brown'
+                                  : 'font-medium text-walnut-brown/85 hover:bg-sage-surface/25 hover:text-walnut-brown'
                               }`
                             }
                           >
                             <IconComponent
-                              className="h-4 w-4 shrink-0 text-amber-glow"
+                              className="h-4 w-4 shrink-0 text-sage-green"
                               aria-hidden="true"
                             />
                             <span>{item.label}</span>
@@ -378,19 +425,19 @@ export function MobileNavbar({
                     Customer Account
                   </p>
 
-                  {currentUser ? (
+                  {isSignedIn ? (
                     <div className="mb-3 rounded-xl border border-sage-green/35 bg-sage-green/10 p-3.5">
                       <div className="flex items-center gap-2.5">
-                        <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-sage-green text-pure-white">
-                          <UserCheck className="h-4 w-4" aria-hidden="true" />
+                        <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-sage-surface text-xs font-bold text-walnut-brown">
+                          {initials}
                         </span>
                         <div className="min-w-0">
                           <p className="truncate text-sm font-semibold text-walnut-brown">
-                            {currentUser.name || 'Customer'}
+                            {displayName || 'Customer'}
                           </p>
-                          {(currentUser.phone || currentUser.email) && (
+                          {(resolvedUser.phone || resolvedUser.email) && (
                             <p className="truncate text-xs text-walnut-brown/70">
-                              {currentUser.phone || currentUser.email}
+                              {resolvedUser.phone || resolvedUser.email}
                             </p>
                           )}
                         </div>
@@ -399,13 +446,13 @@ export function MobileNavbar({
                   ) : null}
 
                   <ul className="space-y-1">
-                    {!currentUser && (
+                    {!isSignedIn ? (
                       <>
                         <li>
                           <Link
                             to={CUSTOMER_ROUTES.LOGIN}
                             onClick={closeDrawer}
-                            className="focus-heritage flex min-h-11 items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-walnut-brown transition-colors hover:bg-warm-cream/70 hover:text-amber-glow"
+                            className="focus-heritage flex min-h-11 items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-walnut-brown transition-colors hover:bg-sage-surface/30 hover:text-walnut-brown"
                           >
                             <LogIn
                               className="h-4 w-4 shrink-0 text-walnut-brown/75"
@@ -418,7 +465,7 @@ export function MobileNavbar({
                           <Link
                             to={CUSTOMER_ROUTES.REGISTER}
                             onClick={closeDrawer}
-                            className="focus-heritage flex min-h-11 items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-walnut-brown transition-colors hover:bg-warm-cream/70 hover:text-amber-glow"
+                            className="focus-heritage flex min-h-11 items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-walnut-brown transition-colors hover:bg-sage-surface/30 hover:text-walnut-brown"
                           >
                             <UserPlus
                               className="h-4 w-4 shrink-0 text-walnut-brown/75"
@@ -428,20 +475,49 @@ export function MobileNavbar({
                           </Link>
                         </li>
                       </>
+                    ) : (
+                      <>
+                        <li>
+                          <Link
+                            to={CUSTOMER_ROUTES.ACCOUNT}
+                            onClick={closeDrawer}
+                            className="focus-heritage flex min-h-11 items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-walnut-brown transition-colors hover:bg-sage-surface/30 hover:text-walnut-brown"
+                          >
+                            <User
+                              className="h-4 w-4 shrink-0 text-sage-green"
+                              aria-hidden="true"
+                            />
+                            <span>My Account</span>
+                          </Link>
+                        </li>
+                        <li>
+                          <Link
+                            to={CUSTOMER_ROUTES.MY_ORDERS}
+                            onClick={closeDrawer}
+                            className="focus-heritage flex min-h-11 items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-walnut-brown transition-colors hover:bg-sage-surface/30 hover:text-walnut-brown"
+                          >
+                            <ClipboardList
+                              className="h-4 w-4 shrink-0 text-sage-green"
+                              aria-hidden="true"
+                            />
+                            <span>My Orders</span>
+                          </Link>
+                        </li>
+                        <li>
+                          <button
+                            type="button"
+                            onClick={handleSignOut}
+                            className="focus-heritage flex min-h-11 w-full cursor-pointer items-center gap-3 rounded-xl px-3.5 py-2.5 text-left text-sm font-medium text-orange-red transition-colors hover:bg-orange-red/10"
+                          >
+                            <LogOut
+                              className="h-4 w-4 shrink-0"
+                              aria-hidden="true"
+                            />
+                            <span>Sign Out</span>
+                          </button>
+                        </li>
+                      </>
                     )}
-                    <li>
-                      <Link
-                        to={CUSTOMER_ROUTES.MY_ORDERS}
-                        onClick={closeDrawer}
-                        className="focus-heritage flex min-h-11 items-center gap-3 rounded-xl px-3.5 py-2.5 text-sm font-medium text-walnut-brown transition-colors hover:bg-warm-cream/70 hover:text-amber-glow"
-                      >
-                        <ClipboardList
-                          className="h-4 w-4 shrink-0 text-walnut-brown/75"
-                          aria-hidden="true"
-                        />
-                        <span>My Orders</span>
-                      </Link>
-                    </li>
                   </ul>
                 </div>
               </div>

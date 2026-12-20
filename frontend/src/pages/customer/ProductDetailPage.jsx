@@ -276,7 +276,7 @@ export function ProductDetailPage({
                 <div className="h-16 animate-pulse rounded-xl bg-warm-cream" />
                 <div className="h-16 animate-pulse rounded-xl bg-warm-cream" />
               </div>
-              <div className="h-12 w-full animate-pulse rounded-xl bg-amber-glow/25" />
+              <div className="h-12 w-full animate-pulse rounded-xl bg-sage-surface/55" />
             </div>
           </div>
         </Container>
@@ -375,7 +375,7 @@ export function ProductDetailPage({
           >
             <Link
               to={CUSTOMER_ROUTES.HOME}
-              className="focus-heritage rounded transition-colors hover:text-amber-glow"
+              className="focus-heritage rounded transition-colors hover:text-sage-green"
             >
               Home
             </Link>
@@ -385,7 +385,7 @@ export function ProductDetailPage({
             />
             <Link
               to={CUSTOMER_ROUTES.SHOP}
-              className="focus-heritage rounded transition-colors hover:text-amber-glow"
+              className="focus-heritage rounded transition-colors hover:text-sage-green"
             >
               Our Sweets
             </Link>
@@ -397,7 +397,7 @@ export function ProductDetailPage({
                 />
                 <Link
                   to={getCategoryPath(categorySlug)}
-                  className="focus-heritage rounded transition-colors hover:text-amber-glow"
+                  className="focus-heritage rounded transition-colors hover:text-sage-green"
                 >
                   {categoryLabel}
                 </Link>
@@ -439,7 +439,7 @@ export function ProductDetailPage({
                     />
                   ) : (
                     <div className="flex h-full w-full flex-col items-center justify-center gap-3 px-6 text-center">
-                      <span className="flex h-16 w-16 items-center justify-center rounded-full bg-pure-white text-amber-glow shadow-xs">
+                      <span className="flex h-16 w-16 items-center justify-center rounded-full bg-pure-white text-sage-green shadow-xs">
                         <Store className="h-8 w-8" aria-hidden="true" />
                       </span>
                       <div>
@@ -448,7 +448,7 @@ export function ProductDetailPage({
                         </p>
                         <p className="mt-1 inline-flex items-center gap-1.5 text-xs font-medium text-walnut-brown/70">
                           <Camera
-                            className="h-3.5 w-3.5 text-amber-glow"
+                            className="h-3.5 w-3.5 text-sage-green"
                             aria-hidden="true"
                           />
                           <span>
@@ -478,7 +478,7 @@ export function ProductDetailPage({
                           aria-label={`View image ${idx + 1} of ${product.name}`}
                           className={`focus-heritage h-16 w-20 cursor-pointer overflow-hidden rounded-xl border bg-warm-cream transition-all ${
                             isSelected
-                              ? 'border-amber-glow ring-2 ring-amber-glow/40'
+                              ? 'border-sage-green ring-2 ring-sage-green/45'
                               : 'border-walnut-brown/15 opacity-80 hover:opacity-100'
                           }`}
                         >
@@ -519,7 +519,7 @@ export function ProductDetailPage({
                       <Badge
                         variant="cream"
                         size="sm"
-                        className="transition-colors hover:border-amber-glow"
+                        className="transition-colors hover:border-sage-green"
                       >
                         {categoryLabel}
                       </Badge>
@@ -697,7 +697,7 @@ export function ProductDetailPage({
                               {relatedProducts.length > 0 && (
                                 <a
                                   href="#related-sweets"
-                                  className="focus-heritage inline-flex h-9 items-center rounded-xl border border-walnut-brown/20 bg-pure-white px-3.5 text-xs font-semibold text-walnut-brown transition-colors hover:border-amber-glow hover:bg-warm-cream"
+                                  className="focus-heritage inline-flex h-9 items-center rounded-xl border border-walnut-brown/20 bg-pure-white px-3.5 text-xs font-semibold text-walnut-brown transition-colors hover:border-sage-green hover:bg-warm-cream"
                                 >
                                   View Related Sweets
                                 </a>
@@ -741,7 +741,7 @@ export function ProductDetailPage({
                 {product.isPlaceholder && (
                   <p className="mt-4 inline-flex items-start gap-2 text-xs text-walnut-brown/70">
                     <Info
-                      className="mt-0.5 h-3.5 w-3.5 shrink-0 text-amber-glow"
+                      className="mt-0.5 h-3.5 w-3.5 shrink-0 text-sage-green"
                       aria-hidden="true"
                     />
                     <span>

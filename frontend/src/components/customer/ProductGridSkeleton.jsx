@@ -54,7 +54,7 @@ export function ProductGridSkeleton({
 
             {/* Action Buttons Row */}
             <div className="mt-4 flex flex-col gap-2 pt-1 sm:flex-row">
-              <div className="h-9 flex-1 animate-pulse rounded-xl bg-amber-glow/20" />
+              <div className="h-9 flex-1 animate-pulse rounded-xl bg-sage-surface/55" />
               <div className="h-9 w-full animate-pulse rounded-xl bg-warm-cream sm:w-28" />
             </div>
           </div>

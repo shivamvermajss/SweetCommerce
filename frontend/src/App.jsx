@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import ErrorBoundary from './components/common/ErrorBoundary.jsx';
+import { AuthProvider } from './context/AuthContext.jsx';
 import { CartProvider } from './context/CartContext.jsx';
 import AppRoutes from './routes/AppRoutes.jsx';
 
@@ -17,10 +18,12 @@ function ScrollToTop() {
 function App() {
   return (
     <ErrorBoundary>
-      <CartProvider>
-        <ScrollToTop />
-        <AppRoutes />
-      </CartProvider>
+      <AuthProvider>
+        <CartProvider>
+          <ScrollToTop />
+          <AppRoutes />
+        </CartProvider>
+      </AuthProvider>
     </ErrorBoundary>
   );
 }

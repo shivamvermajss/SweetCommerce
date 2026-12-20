@@ -110,9 +110,9 @@ export function ProductSpecifications({ product = {}, className = '' }) {
 
       {/* Owner Confirmation Notice */}
       {product?.isPlaceholder && (
-        <div className="mt-5 flex items-start gap-2.5 rounded-xl border border-amber-glow/30 bg-warm-cream/60 px-4 py-2.5 text-xs font-medium text-walnut-brown/85 sm:items-center">
+        <div className="mt-5 flex items-start gap-2.5 rounded-xl border border-sage-green/35 bg-sage-surface/40 px-4 py-2.5 text-xs font-medium text-walnut-brown/85 sm:items-center">
           <Info
-            className="mt-0.5 h-4 w-4 shrink-0 text-amber-glow sm:mt-0"
+            className="mt-0.5 h-4 w-4 shrink-0 text-sage-green sm:mt-0"
             aria-hidden="true"
           />
           <span>
@@ -131,7 +131,7 @@ export function ProductSpecifications({ product = {}, className = '' }) {
             <article className="rounded-2xl border border-walnut-brown/12 bg-warm-cream/40 p-5">
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2.5">
-                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-amber-glow/30 bg-pure-white text-amber-glow">
+                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-amber-glow/55 bg-amber-glow/25 text-walnut-brown">
                     <Sparkles className="h-4 w-4" aria-hidden="true" />
                   </span>
                   <h3 className="font-display text-base font-semibold text-walnut-brown">
@@ -187,7 +187,7 @@ export function ProductSpecifications({ product = {}, className = '' }) {
                     className={`inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border ${
                       allergens.type !== 'empty'
                         ? 'border-orange-red/30 bg-orange-red/10 text-orange-red'
-                        : 'border-amber-glow/30 bg-pure-white text-amber-glow'
+                        : 'border-amber-glow/55 bg-amber-glow/25 text-walnut-brown'
                     }`}
                   >
                     <AlertTriangle className="h-4 w-4" aria-hidden="true" />
@@ -233,7 +233,7 @@ export function ProductSpecifications({ product = {}, className = '' }) {
                 )}
 
                 {allergens.type === 'empty' && (
-                  <p className="rounded-xl border border-amber-glow/30 bg-pure-white px-3.5 py-2.5 text-sm font-medium text-walnut-brown/80">
+                  <p className="rounded-xl border border-sage-green/35 bg-pure-white px-3.5 py-2.5 text-sm font-medium text-walnut-brown/80">
                     Confirm allergen details with store before ordering.
                   </p>
                 )}
@@ -245,7 +245,7 @@ export function ProductSpecifications({ product = {}, className = '' }) {
         {showStorageSection && (
           <>
             {/* Freshness & Shelf Life Card */}
-            <article className="rounded-2xl border border-sage-green/35 bg-sage-green-tint/70 p-5">
+            <article className="rounded-2xl border border-sage-green/35 bg-sage-surface/45 p-5">
               <div className="flex items-center justify-between gap-2">
                 <div className="flex items-center gap-2.5">
                   <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-sage-green/40 bg-pure-white text-sage-green">

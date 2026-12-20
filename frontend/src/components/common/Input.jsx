@@ -76,7 +76,7 @@ export function Input({
       </div>
 
       {error ? (
-        <p id={feedbackId} className="mt-1.5 text-xs font-medium text-orange-red">
+        <p id={feedbackId} role="alert" className="mt-1.5 text-xs font-medium text-orange-red">
           {error}
         </p>
       ) : (

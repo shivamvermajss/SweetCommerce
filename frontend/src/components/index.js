@@ -26,6 +26,10 @@ export { WeightVariantSelector } from './customer/WeightVariantSelector.jsx';
 export { ProductSpecifications } from './customer/ProductSpecifications.jsx';
 export { CartItemCard } from './customer/CartItemCard.jsx';
 export { CartSummaryBox } from './customer/CartSummaryBox.jsx';
+export { CheckoutOrderSummary } from './customer/CheckoutOrderSummary.jsx';
+export { DeliveryMethodSelector } from './customer/DeliveryMethodSelector.jsx';
+export { DeliveryScheduleSelector } from './customer/DeliveryScheduleSelector.jsx';
+export { PaymentMethodSelector } from './customer/PaymentMethodSelector.jsx';
 export { DesktopNavbar } from './customer/DesktopNavbar.jsx';
 export { MobileNavbar } from './customer/MobileNavbar.jsx';
 export { Footer } from './customer/Footer.jsx';
@@ -38,3 +42,7 @@ export { SpecialOccasionsSection } from './customer/SpecialOccasionsSection.jsx'
 export { WhyChooseUsSection } from './customer/WhyChooseUsSection.jsx';
 export { CustomerReviewsSection } from './customer/CustomerReviewsSection.jsx';
 export { LocationSection } from './customer/LocationSection.jsx';
+
+// Admin Console Components
+export { AdminStatCard } from './admin/AdminStatCard.jsx';
+export { VariantEditor } from './admin/VariantEditor.jsx';

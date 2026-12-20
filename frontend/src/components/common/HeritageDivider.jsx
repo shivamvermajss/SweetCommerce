@@ -10,8 +10,8 @@ export default function HeritageDivider({
   const isLight = variant === 'light';
 
   const lineColor = isLight ? 'bg-warm-cream/30' : 'bg-walnut-brown/20';
-  const diamondFill = '#D5851F';
-  const ringStroke = isLight ? '#F0E7D6' : '#5A3E2B';
+  const diamondFill = '#E8B87A';
+  const ringStroke = isLight ? '#F4F1E8' : '#2F3B24';
 
   return (
     <div
@@ -33,7 +33,7 @@ export default function HeritageDivider({
           stroke={ringStroke}
           strokeWidth="1.2"
         />
-        <circle cx="18" cy="8" r="1.6" fill="#FFFFFF" />
+        <circle cx="18" cy="8" r="1.6" fill="#2F3B24" />
         <circle cx="31" cy="8" r="1.5" fill={diamondFill} />
       </svg>
 

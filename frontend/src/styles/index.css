@@ -1,20 +1,32 @@
 @import "tailwindcss";
 
 @theme {
-  /* Canonical Brand Colours — Modern Indian Heritage */
-  --color-warm-cream: #F0E7D6;
-  --color-walnut-brown: #5A3E2B;
-  --color-sage-green: #87A96B;
-  --color-amber-glow: #D5851F;
-  --color-orange-red: #EA2E00;
+  /* Canonical Brand Colours — 5-Colour Organic Heritage Palette */
+  --color-warm-cream: #F4F1E8;
+  --color-bg-canvas: #F4F1E8;
+  --color-sage-surface: #C9D6A3;
+  --color-matcha-surface: #C9D6A3;
+  --color-sage-green: #6B8F47;
+  --color-brand-secondary: #6B8F47;
+  --color-matcha-secondary: #6B8F47;
+  --color-amber-glow: #E8B87A;
+  --color-brand-accent: #E8B87A;
+  --color-honey-accent: #E8B87A;
+  --color-walnut-brown: #2F3B24;
+  --color-text-primary: #2F3B24;
+  --color-forest-ink: #2F3B24;
   --color-pure-white: #FFFFFF;
+  --color-surface-white: #FFFFFF;
+  --color-orange-red: #EA2E00;
 
   /* Controlled Hover & Tint Derivatives */
-  --color-warm-cream-dark: #E5D8C0;
-  --color-walnut-brown-dark: #432D1F;
-  --color-amber-glow-hover: #BD7318;
+  --color-warm-cream-dark: #E6E1D3;
+  --color-walnut-brown-dark: #222B1A;
+  --color-forest-moss-hover: #3D4D30;
+  --color-sage-green-hover: #587839;
+  --color-amber-glow-hover: #D9A765;
   --color-orange-red-hover: #C82700;
-  --color-sage-green-tint: #EFF4EB;
+  --color-sage-green-tint: #C9D6A3;
 
   /* Typography */
   --font-display: "Playfair Display", Georgia, serif;
@@ -38,28 +50,28 @@
   }
 
   ::selection {
-    background-color: #D5851F;
-    color: #FFFFFF;
+    background-color: #E8B87A;
+    color: #2F3B24;
   }
 }
 
-/* Custom subtle heritage scrollbar */
+/* Custom subtle organic heritage scrollbar */
 ::-webkit-scrollbar {
   width: 8px;
   height: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background-color: #F0E7D6;
+  background-color: #F4F1E8;
 }
 
 ::-webkit-scrollbar-thumb {
-  background-color: rgba(90, 62, 43, 0.35);
+  background-color: rgba(47, 59, 36, 0.35);
   border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(90, 62, 43, 0.55);
+  background-color: rgba(47, 59, 36, 0.55);
 }
 
 @layer components {
@@ -73,11 +85,11 @@
   }
 
   .surface-card {
-    @apply rounded-2xl border border-walnut-brown/12 bg-pure-white text-walnut-brown shadow-[0_6px_24px_-6px_rgba(90,62,43,0.10)];
+    @apply rounded-2xl border border-walnut-brown/14 bg-pure-white text-walnut-brown shadow-[0_6px_24px_-6px_rgba(47,59,36,0.10)];
   }
 
   .surface-sage {
-    @apply rounded-2xl border border-sage-green/35 bg-sage-green-tint text-walnut-brown;
+    @apply rounded-2xl border border-sage-green/40 bg-sage-surface/65 text-walnut-brown;
   }
 
   .surface-walnut {
@@ -86,20 +98,20 @@
 
   /* Semantic Border & Focus Utilities */
   .border-heritage {
-    @apply border border-walnut-brown/12;
+    @apply border border-walnut-brown/14;
   }
 
   .focus-heritage {
-    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-amber-glow/50 focus-visible:ring-offset-1;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sage-green/55 focus-visible:ring-offset-1;
   }
 
   /* Semantic State Badges */
   .badge-fresh {
-    @apply inline-flex items-center gap-1.5 rounded-full border border-sage-green/40 bg-sage-green-tint px-3 py-1 text-xs font-semibold text-walnut-brown;
+    @apply inline-flex items-center gap-1.5 rounded-full border border-sage-green/40 bg-sage-surface/55 px-3 py-1 text-xs font-semibold text-walnut-brown;
   }
 
   .badge-offer {
-    @apply inline-flex items-center gap-1.5 rounded-full bg-amber-glow px-3 py-1 text-xs font-semibold text-pure-white transition-colors hover:bg-amber-glow-hover;
+    @apply inline-flex items-center gap-1.5 rounded-full bg-amber-glow px-3 py-1 text-xs font-semibold text-walnut-brown transition-colors hover:bg-amber-glow-hover;
   }
 
   .badge-urgent {

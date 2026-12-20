@@ -25,7 +25,7 @@ const IDENTITY_PILLARS = [
     description:
       'Sweets and namkeen prepared in fresh batches with care for taste, texture, and everyday celebration quality.',
     icon: Sparkles,
-    accentClasses: 'border-amber-glow/30 bg-amber-glow/12 text-amber-glow',
+    accentClasses: 'border-amber-glow/55 bg-amber-glow/25 text-walnut-brown',
   },
   {
     key: 'pure-veg',
@@ -33,7 +33,7 @@ const IDENTITY_PILLARS = [
     description:
       'A 100% pure vegetarian mithai kitchen rooted in traditional Indian culinary practices and trusted ingredients.',
     icon: Leaf,
-    accentClasses: 'border-sage-green/40 bg-sage-green-tint text-sage-green',
+    accentClasses: 'border-sage-green/40 bg-sage-surface/55 text-walnut-brown',
   },
   {
     key: 'chunar-trust',
@@ -103,7 +103,7 @@ export function BrandIntroSection({ className = '' }) {
             </div>
 
             {/* Storefront Identity Summary Strip */}
-            <div className="mt-6 flex flex-wrap items-center gap-3 rounded-2xl border border-sage-green/35 bg-sage-green-tint/70 px-4 py-3 text-xs font-medium text-walnut-brown sm:text-sm">
+            <div className="mt-6 flex flex-wrap items-center gap-3 rounded-2xl border border-sage-green/40 bg-sage-surface/45 px-4 py-3 text-xs font-medium text-walnut-brown sm:text-sm">
               <Store
                 className="h-4 w-4 shrink-0 text-sage-green"
                 aria-hidden="true"
@@ -138,7 +138,7 @@ export function BrandIntroSection({ className = '' }) {
             }}
             className="lg:col-span-6"
           >
-            <div className="rounded-3xl border border-walnut-brown/12 bg-gradient-to-br from-warm-cream via-warm-cream/85 to-sage-green-tint/60 p-5 shadow-[0_10px_32px_-12px_rgba(90,62,43,0.14)] sm:p-7">
+            <div className="rounded-3xl border border-walnut-brown/12 bg-gradient-to-br from-warm-cream via-warm-cream/85 to-sage-surface/55 p-5 shadow-[0_10px_32px_-12px_rgba(47,59,36,0.14)] sm:p-7">
               {/* Top Brand Plaque */}
               <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-walnut-brown/12 pb-4">
                 <BrandLogo
@@ -159,7 +159,7 @@ export function BrandIntroSection({ className = '' }) {
                   return (
                     <article
                       key={pillar.key}
-                      className="flex items-start gap-4 rounded-2xl border border-walnut-brown/12 bg-pure-white p-4 shadow-[0_4px_18px_-6px_rgba(90,62,43,0.08)] transition-transform duration-200 hover:-translate-y-0.5 sm:p-5"
+                      className="flex items-start gap-4 rounded-2xl border border-walnut-brown/12 bg-pure-white p-4 shadow-[0_4px_18px_-6px_rgba(47,59,36,0.08)] transition-transform duration-200 hover:-translate-y-0.5 sm:p-5"
                     >
                       <span
                         className={`inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border ${pillar.accentClasses}`}

@@ -24,14 +24,14 @@ const CRAFT_HIGHLIGHTS = [
     title: 'Authentic Recipes',
     description: 'Traditional methods crafted with care for rich mithai taste.',
     icon: Sparkles,
-    iconClasses: 'bg-amber-glow/15 text-amber-glow',
+    iconClasses: 'bg-amber-glow/25 text-walnut-brown',
   },
   {
     key: 'packing',
     title: 'Careful Hygienic Packing',
     description: 'Cleanly boxed portions for safe pickup and home delivery.',
     icon: PackageCheck,
-    iconClasses: 'bg-sage-green-tint text-sage-green',
+    iconClasses: 'bg-sage-surface/55 text-walnut-brown',
   },
   {
     key: 'hospitality',
@@ -56,13 +56,13 @@ function HeritageKitchenArtwork() {
         d="M58 196V96C58 55 112 26 180 26C248 26 302 55 302 96V196"
         fill="#FFFFFF"
         fillOpacity="0.88"
-        stroke="#5A3E2B"
+        stroke="#2F3B24"
         strokeOpacity="0.22"
         strokeWidth="2"
       />
       <path
         d="M72 196V100C72 65 120 40 180 40C240 40 288 65 288 100V196"
-        stroke="#D5851F"
+        stroke="#6B8F47"
         strokeOpacity="0.45"
         strokeWidth="1.25"
         strokeDasharray="4 4"
@@ -71,47 +71,47 @@ function HeritageKitchenArtwork() {
       {/* Brass Kadhai / Traditional Sweet Pan & Diya Glow */}
       <path
         d="M116 140C116 168 144 184 180 184C216 184 244 168 244 140H116Z"
-        fill="#D5851F"
-        fillOpacity="0.9"
-        stroke="#5A3E2B"
+        fill="#E8B87A"
+        fillOpacity="0.95"
+        stroke="#2F3B24"
         strokeWidth="2"
       />
       {/* Brass Handles */}
       <path
         d="M116 144C106 144 102 152 108 158C111 161 116 160 119 156"
-        stroke="#5A3E2B"
+        stroke="#2F3B24"
         strokeWidth="2.5"
         strokeLinecap="round"
       />
       <path
         d="M244 144C254 144 258 152 252 158C249 161 244 160 241 156"
-        stroke="#5A3E2B"
+        stroke="#2F3B24"
         strokeWidth="2.5"
         strokeLinecap="round"
       />
 
       {/* Mithai Pyramid Inside Vessel */}
-      <circle cx="160" cy="128" r="14" fill="#F0E7D6" stroke="#5A3E2B" strokeWidth="1.6" />
-      <circle cx="200" cy="128" r="14" fill="#F0E7D6" stroke="#5A3E2B" strokeWidth="1.6" />
-      <circle cx="180" cy="116" r="15" fill="#FFFFFF" stroke="#5A3E2B" strokeWidth="1.8" />
-      <circle cx="180" cy="116" r="5" fill="#87A96B" fillOpacity="0.75" />
+      <circle cx="160" cy="128" r="14" fill="#F4F1E8" stroke="#2F3B24" strokeWidth="1.6" />
+      <circle cx="200" cy="128" r="14" fill="#F4F1E8" stroke="#2F3B24" strokeWidth="1.6" />
+      <circle cx="180" cy="116" r="15" fill="#FFFFFF" stroke="#2F3B24" strokeWidth="1.8" />
+      <circle cx="180" cy="116" r="5" fill="#6B8F47" fillOpacity="0.8" />
 
       {/* Aromatic Warmth / Steam Curves */}
       <path
         d="M150 94C146 84 152 76 148 68"
-        stroke="#D5851F"
+        stroke="#6B8F47"
         strokeWidth="1.8"
         strokeLinecap="round"
       />
       <path
         d="M180 90C176 78 184 70 180 60"
-        stroke="#D5851F"
+        stroke="#6B8F47"
         strokeWidth="1.8"
         strokeLinecap="round"
       />
       <path
         d="M210 94C206 84 212 76 208 68"
-        stroke="#D5851F"
+        stroke="#6B8F47"
         strokeWidth="1.8"
         strokeLinecap="round"
       />
@@ -122,7 +122,7 @@ function HeritageKitchenArtwork() {
         y1="196"
         x2="316"
         y2="196"
-        stroke="#5A3E2B"
+        stroke="#2F3B24"
         strokeWidth="2"
         strokeLinecap="round"
       />
@@ -188,7 +188,7 @@ export function OurStorySection({
             className="lg:col-span-6"
           >
             <div className="surface-card overflow-hidden p-3.5 sm:p-5">
-              <div className="relative flex aspect-[4/3] w-full flex-col items-center justify-center overflow-hidden rounded-xl border border-amber-glow/25 bg-gradient-to-b from-warm-cream/75 via-warm-cream/45 to-pure-white p-4">
+              <div className="relative flex aspect-[4/3] w-full flex-col items-center justify-center overflow-hidden rounded-xl border border-walnut-brown/12 bg-gradient-to-b from-sage-surface/45 via-warm-cream/65 to-pure-white p-4">
                 {hasStoryImage ? (
                   <img
                     src={storyImageUrl}
@@ -204,7 +204,7 @@ export function OurStorySection({
                     <div className="mt-2 w-full rounded-xl border border-walnut-brown/12 bg-pure-white/95 px-3.5 py-2.5 text-center shadow-2xs">
                       <p className="inline-flex items-center justify-center gap-1.5 text-xs font-medium text-walnut-brown/80">
                         <Camera
-                          className="h-3.5 w-3.5 shrink-0 text-amber-glow"
+                          className="h-3.5 w-3.5 shrink-0 text-sage-green"
                           aria-hidden="true"
                         />
                         <span>
@@ -221,7 +221,7 @@ export function OurStorySection({
               <div className="mt-3.5 flex flex-wrap items-center justify-between gap-2 px-1">
                 <p className="inline-flex items-center gap-1.5 text-xs font-medium text-walnut-brown/80">
                   <MapPin
-                    className="h-3.5 w-3.5 shrink-0 text-amber-glow"
+                    className="h-3.5 w-3.5 shrink-0 text-sage-green"
                     aria-hidden="true"
                   />
                   <span>{LOCATION_SUMMARY}</span>
@@ -269,7 +269,7 @@ export function OurStorySection({
                 return (
                   <article
                     key={item.key}
-                    className="rounded-2xl border border-walnut-brown/12 bg-pure-white/95 p-4 shadow-[0_4px_16px_-6px_rgba(90,62,43,0.08)]"
+                    className="rounded-2xl border border-walnut-brown/12 bg-pure-white/95 p-4 shadow-[0_4px_16px_-6px_rgba(47,59,36,0.08)]"
                   >
                     <span
                       className={`inline-flex h-9 w-9 items-center justify-center rounded-xl ${item.iconClasses}`}

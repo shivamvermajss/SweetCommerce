@@ -2,16 +2,32 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useNavigate } from 'react-router-dom';
 import {
   ChevronDown,
+  ClipboardList,
+  LogOut,
   MapPin,
   PackageSearch,
   Search,
   ShoppingBag,
   Truck,
   User,
-  UserCheck,
 } from 'lucide-react';
+import { useAuth } from '../../hooks/useAuth.js';
 import { CUSTOMER_ROUTES } from '../../routes/routePaths.js';
 import BrandLogo from '../common/BrandLogo.jsx';
+
+function getUserInitials(name = '') {
+  const parts = String(name ?? '')
+    .trim()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (parts.length === 0) {
+    return 'U';
+  }
+  if (parts.length === 1) {
+    return parts[0].charAt(0).toUpperCase();
+  }
+  return `${parts[0].charAt(0)}${parts[parts.length - 1].charAt(0)}`.toUpperCase();
+}
 
 const DESKTOP_NAV_LINKS = [
   { to: CUSTOMER_ROUTES.HOME, label: 'Home', end: true },
@@ -23,18 +39,35 @@ const DESKTOP_NAV_LINKS = [
 export function DesktopNavbar({
   cartCount = 0,
   onOpenCart,
-  currentUser = null,
+  currentUser,
 }) {
   const navigate = useNavigate();
+  const { user: authUser, isAuthenticated, logout } = useAuth();
   const [searchQuery, setSearchQuery] = useState('');
   const [isAccountMenuOpen, setIsAccountMenuOpen] = useState(false);
   const accountMenuRef = useRef(null);
 
+  const resolvedUser =
+    currentUser !== undefined
+      ? currentUser
+      : isAuthenticated
+        ? authUser
+        : null;
+  const isSignedIn = Boolean(resolvedUser);
+  const displayName = resolvedUser?.fullName || resolvedUser?.name || '';
+  const initials = getUserInitials(displayName);
+
   const normalizedCount = Math.max(0, Number(cartCount) || 0);
   const badgeCountText = normalizedCount > 99 ? '99+' : String(normalizedCount);
-  const accountLabel = currentUser?.name
-    ? String(currentUser.name).trim().split(/\s+/)[0]
+  const accountLabel = displayName
+    ? displayName.trim().split(/\s+/)[0]
     : 'Account';
+
+  const handleSignOut = () => {
+    setIsAccountMenuOpen(false);
+    logout();
+    navigate(CUSTOMER_ROUTES.HOME);
+  };
 
   useEffect(() => {
     if (!isAccountMenuOpen) {
@@ -78,17 +111,13 @@ export function DesktopNavbar({
   };
 
   const cartButtonClasses =
-    'focus-heritage relative inline-flex h-10 items-center gap-2 rounded-xl border border-walnut-brown/20 bg-warm-cream/80 px-3.5 text-sm font-semibold text-walnut-brown transition-colors duration-150 hover:border-amber-glow hover:bg-warm-cream cursor-pointer';
+    'focus-heritage relative inline-flex h-10 items-center gap-2 rounded-full bg-walnut-brown px-4 text-sm font-semibold text-pure-white shadow-xs transition-colors duration-150 hover:bg-forest-moss-hover cursor-pointer';
 
   const cartInner = (
     <>
-      <ShoppingBag className="h-4 w-4 text-walnut-brown" aria-hidden="true" />
+      <ShoppingBag className="h-4 w-4 text-pure-white" aria-hidden="true" />
       <span>Cart</span>
-      <span
-        className={`inline-flex min-w-[1.35rem] items-center justify-center rounded-full px-1.5 py-0.5 text-[11px] font-bold tabular-nums text-pure-white ${
-          normalizedCount > 0 ? 'bg-orange-red' : 'bg-amber-glow'
-        }`}
-      >
+      <span className="inline-flex min-w-[1.35rem] items-center justify-center rounded-full bg-amber-glow px-1.5 py-0.5 text-[11px] font-bold tabular-nums text-walnut-brown">
         {badgeCountText}
       </span>
     </>
@@ -130,7 +159,7 @@ export function DesktopNavbar({
       </div>
 
       {/* Main Desktop Header Bar */}
-      <div className="border-b border-walnut-brown/12 bg-pure-white/95 shadow-[0_4px_20px_-8px_rgba(90,62,43,0.10)] backdrop-blur-md">
+      <div className="border-b border-walnut-brown/12 bg-pure-white/95 shadow-[0_4px_20px_-8px_rgba(47,59,36,0.10)] backdrop-blur-md">
         <div className="mx-auto flex h-20 w-full max-w-7xl items-center justify-between gap-6 px-4 sm:px-6 lg:px-8">
           {/* Left: Brand Crest */}
           <div className="shrink-0">
@@ -155,8 +184,8 @@ export function DesktopNavbar({
                 className={({ isActive }) =>
                   `focus-heritage relative py-2 font-sans text-sm transition-colors duration-150 ${
                     isActive
-                      ? 'font-semibold text-walnut-brown after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:rounded-full after:bg-amber-glow'
-                      : 'font-medium text-walnut-brown/80 hover:text-amber-glow'
+                      ? 'font-semibold text-walnut-brown after:absolute after:inset-x-0 after:bottom-0 after:h-0.5 after:rounded-full after:bg-sage-green'
+                      : 'font-medium text-walnut-brown/80 hover:text-sage-green'
                   }`
                 }
               >
@@ -170,7 +199,7 @@ export function DesktopNavbar({
             <form
               role="search"
               onSubmit={handleSearchSubmit}
-              className="relative flex h-10 w-56 items-center rounded-xl border border-walnut-brown/20 bg-warm-cream/45 transition-colors focus-within:border-amber-glow focus-within:bg-pure-white focus-within:ring-2 focus-within:ring-amber-glow/50 xl:w-64"
+              className="relative flex h-10 w-56 items-center rounded-xl border border-walnut-brown/20 bg-warm-cream/45 transition-colors focus-within:border-sage-green focus-within:bg-pure-white focus-within:ring-2 focus-within:ring-sage-green/35 xl:w-64"
             >
               <input
                 type="search"
@@ -183,81 +212,95 @@ export function DesktopNavbar({
               <button
                 type="submit"
                 aria-label="Submit search"
-                className="focus-heritage absolute right-1.5 inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-lg text-walnut-brown/75 transition-colors hover:bg-warm-cream hover:text-amber-glow"
+                className="focus-heritage absolute right-1.5 inline-flex h-7 w-7 cursor-pointer items-center justify-center rounded-lg text-walnut-brown/75 transition-colors hover:bg-warm-cream hover:text-sage-green"
               >
                 <Search className="h-4 w-4" aria-hidden="true" />
               </button>
             </form>
 
-            {/* Account Dropdown */}
-            <div className="relative" ref={accountMenuRef}>
-              <button
-                type="button"
-                onClick={() => setIsAccountMenuOpen((prev) => !prev)}
-                aria-expanded={isAccountMenuOpen}
-                aria-haspopup="menu"
-                className="focus-heritage inline-flex h-10 cursor-pointer items-center gap-1.5 rounded-xl border border-walnut-brown/20 bg-pure-white px-3 text-sm font-medium text-walnut-brown transition-colors duration-150 hover:border-amber-glow hover:text-amber-glow"
+            {/* Account Action / Dropdown */}
+            {!isSignedIn ? (
+              <Link
+                to={CUSTOMER_ROUTES.LOGIN}
+                aria-label="Sign in to your account"
+                className="focus-heritage inline-flex h-10 items-center gap-1.5 rounded-xl border border-walnut-brown/20 bg-pure-white px-3 text-sm font-medium text-walnut-brown transition-colors duration-150 hover:border-sage-green hover:text-sage-green"
               >
-                {currentUser ? (
-                  <UserCheck className="h-4 w-4 text-sage-green" aria-hidden="true" />
-                ) : (
-                  <User className="h-4 w-4 text-walnut-brown/80" aria-hidden="true" />
-                )}
-                <span>{accountLabel}</span>
-                <ChevronDown
-                  className={`h-3.5 w-3.5 transition-transform duration-150 ${
-                    isAccountMenuOpen ? 'rotate-180' : ''
-                  }`}
-                  aria-hidden="true"
-                />
-              </button>
-
-              {isAccountMenuOpen && (
-                <div
-                  role="menu"
-                  aria-label="Account menu"
-                  className="absolute right-0 mt-2 w-48 overflow-hidden rounded-2xl border border-walnut-brown/12 bg-pure-white py-1.5 shadow-[0_12px_30px_-8px_rgba(90,62,43,0.18)]"
+                <User className="h-4 w-4 text-walnut-brown/80" aria-hidden="true" />
+                <span>Account</span>
+              </Link>
+            ) : (
+              <div className="relative" ref={accountMenuRef}>
+                <button
+                  type="button"
+                  onClick={() => setIsAccountMenuOpen((prev) => !prev)}
+                  aria-expanded={isAccountMenuOpen}
+                  aria-haspopup="menu"
+                  className="focus-heritage inline-flex h-10 cursor-pointer items-center gap-2 rounded-xl border border-sage-green/45 bg-pure-white px-2.5 text-sm font-medium text-walnut-brown transition-colors duration-150 hover:border-sage-green hover:text-sage-green"
                 >
-                  {!currentUser && (
-                    <>
-                      <Link
-                        to={CUSTOMER_ROUTES.LOGIN}
-                        role="menuitem"
-                        onClick={() => setIsAccountMenuOpen(false)}
-                        className="block px-4 py-2 text-sm font-medium text-walnut-brown transition-colors hover:bg-warm-cream hover:text-amber-glow"
-                      >
-                        Login
-                      </Link>
-                      <Link
-                        to={CUSTOMER_ROUTES.REGISTER}
-                        role="menuitem"
-                        onClick={() => setIsAccountMenuOpen(false)}
-                        className="block px-4 py-2 text-sm font-medium text-walnut-brown transition-colors hover:bg-warm-cream hover:text-amber-glow"
-                      >
-                        Register
-                      </Link>
-                      <div className="my-1 border-t border-walnut-brown/10" />
-                    </>
-                  )}
-                  <Link
-                    to={CUSTOMER_ROUTES.MY_ORDERS}
-                    role="menuitem"
-                    onClick={() => setIsAccountMenuOpen(false)}
-                    className="block px-4 py-2 text-sm font-medium text-walnut-brown transition-colors hover:bg-warm-cream hover:text-amber-glow"
+                  <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-sage-surface text-[11px] font-bold text-walnut-brown">
+                    {initials}
+                  </span>
+                  <span>{accountLabel}</span>
+                  <ChevronDown
+                    className={`h-3.5 w-3.5 transition-transform duration-150 ${
+                      isAccountMenuOpen ? 'rotate-180' : ''
+                    }`}
+                    aria-hidden="true"
+                  />
+                </button>
+
+                {isAccountMenuOpen && (
+                  <div
+                    role="menu"
+                    aria-label="Account menu"
+                    className="absolute right-0 mt-2 w-56 overflow-hidden rounded-2xl border border-walnut-brown/12 bg-pure-white py-1.5 shadow-[0_12px_30px_-8px_rgba(47,59,36,0.18)]"
                   >
-                    My Orders
-                  </Link>
-                  <Link
-                    to={CUSTOMER_ROUTES.TRACK_ORDER}
-                    role="menuitem"
-                    onClick={() => setIsAccountMenuOpen(false)}
-                    className="block px-4 py-2 text-sm font-medium text-walnut-brown transition-colors hover:bg-warm-cream hover:text-amber-glow"
-                  >
-                    Track Order
-                  </Link>
-                </div>
-              )}
-            </div>
+                    <div className="border-b border-walnut-brown/10 px-4 py-2.5">
+                      <p className="truncate text-sm font-semibold text-walnut-brown">
+                        {displayName || 'Customer'}
+                      </p>
+                      {(resolvedUser.email || resolvedUser.phone) && (
+                        <p className="truncate text-xs text-walnut-brown/70">
+                          {resolvedUser.email || resolvedUser.phone}
+                        </p>
+                      )}
+                    </div>
+
+                    <Link
+                      to={CUSTOMER_ROUTES.ACCOUNT}
+                      role="menuitem"
+                      onClick={() => setIsAccountMenuOpen(false)}
+                      className="flex items-center gap-2 px-4 py-2 text-sm font-medium text-walnut-brown transition-colors hover:bg-sage-surface/35"
+                    >
+                      <User className="h-4 w-4 text-sage-green" aria-hidden="true" />
+                      <span>My Account</span>
+                    </Link>
+
+                    <Link
+                      to={CUSTOMER_ROUTES.MY_ORDERS}
+                      role="menuitem"
+                      onClick={() => setIsAccountMenuOpen(false)}
+                      className="flex items-center gap-2 px-4 py-2 text-sm font-medium text-walnut-brown transition-colors hover:bg-sage-surface/35"
+                    >
+                      <ClipboardList className="h-4 w-4 text-sage-green" aria-hidden="true" />
+                      <span>My Orders</span>
+                    </Link>
+
+                    <div className="my-1 border-t border-walnut-brown/10" />
+
+                    <button
+                      type="button"
+                      role="menuitem"
+                      onClick={handleSignOut}
+                      className="flex w-full cursor-pointer items-center gap-2 px-4 py-2 text-left text-sm font-medium text-orange-red transition-colors hover:bg-orange-red/10"
+                    >
+                      <LogOut className="h-4 w-4" aria-hidden="true" />
+                      <span>Sign Out</span>
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
 
             {/* Cart Button */}
             {typeof onOpenCart === 'function' ? (

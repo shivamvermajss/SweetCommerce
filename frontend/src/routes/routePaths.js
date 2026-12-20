@@ -7,6 +7,7 @@ export const CUSTOMER_ROUTES = {
   CHECKOUT: '/checkout',
   ORDER_SUCCESS: '/order-success',
   MY_ORDERS: '/my-orders',
+  ACCOUNT: '/account',
   TRACK_ORDER: '/track-order',
   ABOUT: '/about',
   CONTACT: '/contact',

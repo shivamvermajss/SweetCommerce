@@ -15,7 +15,7 @@ export function CustomerLayout({
   children,
   cartCount,
   onOpenCart,
-  currentUser = null,
+  currentUser,
   categories,
   businessSettings = null,
 }) {

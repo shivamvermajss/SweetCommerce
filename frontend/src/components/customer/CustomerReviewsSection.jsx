@@ -95,7 +95,7 @@ function StarRatingRow({ rating = 5 }) {
             key={starIndex}
             className={`h-4 w-4 ${
               isFilled
-                ? 'fill-amber-glow text-amber-glow'
+                ? 'fill-amber-glow text-walnut-brown/45'
                 : 'fill-warm-cream text-walnut-brown/25'
             }`}
             aria-hidden="true"
@@ -242,9 +242,9 @@ export function CustomerReviewsSection({
 
         {/* Placeholder Transparency Note */}
         {isShowingPreviews && (
-          <div className="mx-auto mt-5 flex max-w-2xl items-center justify-center gap-2 rounded-xl border border-amber-glow/30 bg-warm-cream/60 px-4 py-2.5 text-center text-xs font-medium text-walnut-brown/85">
+          <div className="mx-auto mt-5 flex max-w-2xl items-center justify-center gap-2 rounded-xl border border-sage-green/35 bg-sage-surface/40 px-4 py-2.5 text-center text-xs font-medium text-walnut-brown/85">
             <Info
-              className="h-4 w-4 shrink-0 text-amber-glow"
+              className="h-4 w-4 shrink-0 text-sage-green"
               aria-hidden="true"
             />
             <span>
@@ -273,12 +273,12 @@ export function CustomerReviewsSection({
                   delay: prefersReducedMotion ? 0 : Math.min(index * 0.06, 0.24),
                   ease: 'easeOut',
                 }}
-                className="flex h-full flex-col rounded-2xl border border-walnut-brown/15 bg-pure-white p-6 shadow-[0_6px_22px_-8px_rgba(90,62,43,0.10)] transition-all duration-200 hover:-translate-y-0.5 hover:border-amber-glow/45 hover:shadow-[0_14px_28px_-10px_rgba(90,62,43,0.14)]"
+                className="flex h-full flex-col rounded-2xl border border-walnut-brown/15 bg-pure-white p-6 shadow-[0_6px_22px_-8px_rgba(47,59,36,0.10)] transition-all duration-200 hover:-translate-y-0.5 hover:border-sage-green/50 hover:shadow-[0_14px_28px_-10px_rgba(47,59,36,0.14)]"
               >
                 {/* Top: Stars + Quote Icon */}
                 <div className="flex items-center justify-between gap-2">
                   <StarRatingRow rating={review.rating} />
-                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-warm-cream text-amber-glow">
+                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-full bg-sage-surface/45 text-walnut-brown">
                     <Quote className="h-4 w-4" aria-hidden="true" />
                   </span>
                 </div>

@@ -21,7 +21,7 @@ export default function RoutePlaceholderCard({
   return (
     <section className="heritage-container flex min-h-[60vh] items-center justify-center py-10">
       <div className="w-full max-w-xl rounded-2xl border border-walnut-brown/15 bg-pure-white p-7 text-center shadow-sm sm:p-8">
-        <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-warm-cream text-amber-glow">
+        <div className="mx-auto mb-4 flex h-12 w-12 items-center justify-center rounded-full bg-sage-surface/55 text-walnut-brown">
           <Icon className="h-6 w-6" aria-hidden="true" />
         </div>
 
@@ -34,7 +34,7 @@ export default function RoutePlaceholderCard({
           {title}
         </h1>
 
-        <p className="mt-2 inline-flex items-center gap-1.5 rounded-md bg-warm-cream px-3 py-1 font-mono text-xs font-medium text-amber-glow">
+        <p className="mt-2 inline-flex items-center gap-1.5 rounded-md bg-warm-cream px-3 py-1 font-mono text-xs font-medium text-sage-green">
           <Compass className="h-3.5 w-3.5" aria-hidden="true" />
           <span>{routePath}</span>
         </p>
@@ -55,7 +55,7 @@ export default function RoutePlaceholderCard({
         <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
           <Link
             to={isAdmin ? ADMIN_ROUTES.DASHBOARD : CUSTOMER_ROUTES.HOME}
-            className="inline-flex items-center gap-1.5 rounded-lg bg-walnut-brown px-4 py-2 text-xs font-semibold text-pure-white transition-colors hover:bg-amber-glow"
+            className="inline-flex items-center gap-1.5 rounded-lg bg-walnut-brown px-4 py-2 text-xs font-semibold text-pure-white transition-colors hover:bg-forest-moss-hover"
           >
             <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
             <span>{isAdmin ? 'Back to Admin Dashboard' : 'Back to Storefront Home'}</span>
@@ -64,14 +64,14 @@ export default function RoutePlaceholderCard({
           {isAdmin ? (
             <Link
               to={CUSTOMER_ROUTES.HOME}
-              className="inline-flex items-center rounded-lg border border-walnut-brown/20 bg-warm-cream px-4 py-2 text-xs font-semibold text-walnut-brown transition-colors hover:border-amber-glow hover:text-amber-glow"
+              className="inline-flex items-center rounded-lg border border-walnut-brown/20 bg-warm-cream px-4 py-2 text-xs font-semibold text-walnut-brown transition-colors hover:border-sage-green hover:text-sage-green"
             >
               Visit Customer Store
             </Link>
           ) : (
             <Link
               to={CUSTOMER_ROUTES.SHOP}
-              className="inline-flex items-center rounded-lg border border-walnut-brown/20 bg-warm-cream px-4 py-2 text-xs font-semibold text-walnut-brown transition-colors hover:border-amber-glow hover:text-amber-glow"
+              className="inline-flex items-center rounded-lg border border-walnut-brown/20 bg-warm-cream px-4 py-2 text-xs font-semibold text-walnut-brown transition-colors hover:border-sage-green hover:text-sage-green"
             >
               Browse Shop Route
             </Link>

@@ -6,13 +6,13 @@ import { LoadingSpinner } from './LoadingSpinner.jsx';
 
 const SECONDARY_VARIANTS = {
   outline:
-    'border border-walnut-brown/30 bg-pure-white text-walnut-brown hover:border-walnut-brown hover:bg-warm-cream',
+    'border border-walnut-brown/25 bg-pure-white text-walnut-brown hover:border-walnut-brown/45 hover:bg-sage-surface/35',
   cream:
-    'border border-walnut-brown/15 bg-warm-cream text-walnut-brown hover:bg-warm-cream-dark',
+    'border border-walnut-brown/20 bg-warm-cream text-walnut-brown hover:border-walnut-brown/40 hover:bg-sage-surface/35',
   sage:
-    'border border-sage-green/45 bg-sage-green-tint text-walnut-brown hover:bg-sage-green hover:text-pure-white',
+    'border border-sage-green/45 bg-sage-surface/55 text-walnut-brown hover:bg-sage-green hover:text-pure-white',
   ghost:
-    'bg-transparent text-walnut-brown hover:bg-warm-cream',
+    'bg-transparent text-walnut-brown hover:bg-sage-surface/35',
 };
 
 export function SecondaryButton({

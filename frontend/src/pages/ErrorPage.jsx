@@ -47,7 +47,7 @@ export default function ErrorPage({ error, resetError }) {
           <button
             type="button"
             onClick={handleTryAgain}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-amber-glow px-5 py-2.5 text-sm font-semibold text-pure-white transition-colors hover:bg-walnut-brown"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-walnut-brown px-5 py-2.5 text-sm font-semibold text-pure-white transition-colors hover:bg-forest-moss-hover"
           >
             <RotateCcw className="h-4 w-4" aria-hidden="true" />
             <span>Try Again</span>
@@ -56,7 +56,7 @@ export default function ErrorPage({ error, resetError }) {
           <button
             type="button"
             onClick={handleReturnHome}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-walnut-brown/20 bg-warm-cream px-5 py-2.5 text-sm font-semibold text-walnut-brown transition-colors hover:border-amber-glow hover:text-amber-glow"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-lg border border-walnut-brown/20 bg-warm-cream px-5 py-2.5 text-sm font-semibold text-walnut-brown transition-colors hover:border-sage-green hover:text-sage-green"
           >
             <Home className="h-4 w-4" aria-hidden="true" />
             <span>Return Home</span>

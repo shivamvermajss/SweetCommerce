@@ -2,6 +2,7 @@ import { Route, Routes } from 'react-router-dom';
 import AdminLayout from '../layouts/AdminLayout.jsx';
 import CustomerLayout from '../layouts/CustomerLayout.jsx';
 import AboutPage from '../pages/customer/AboutPage.jsx';
+import AccountPage from '../pages/customer/AccountPage.jsx';
 import CartPage from '../pages/customer/CartPage.jsx';
 import CategoryPage from '../pages/customer/CategoryPage.jsx';
 import CheckoutPage from '../pages/customer/CheckoutPage.jsx';
@@ -47,6 +48,7 @@ export default function AppRoutes() {
         <Route path={CUSTOMER_ROUTES.REGISTER} element={<RegisterPage />} />
 
         <Route element={<ProtectedRoute />}>
+          <Route path={CUSTOMER_ROUTES.ACCOUNT} element={<AccountPage />} />
           <Route path={CUSTOMER_ROUTES.MY_ORDERS} element={<MyOrdersPage />} />
         </Route>
 

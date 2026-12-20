@@ -216,7 +216,7 @@ export function Footer({
               Delivery and Store Pickup in Chunar, Mirzapur, Uttar Pradesh.
             </p>
 
-            {/* Pure Veg & Freshness Pill (#87A96B Sage Green) */}
+            {/* Pure Veg & Freshness Pill (#6B8F47 Sage Green) */}
             <div className="inline-flex items-center gap-2 rounded-full border border-sage-green/55 bg-sage-green/20 px-3 py-1 text-xs font-semibold text-warm-cream">
               <Leaf
                 className="h-3.5 w-3.5 shrink-0 text-sage-green"
@@ -234,7 +234,7 @@ export function Footer({
                 {SOCIAL_CHANNELS.map((channel) => {
                   const configuredUrl = resolvedSocial?.[channel.key];
                   const sharedClasses =
-                    'focus-heritage inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-warm-cream/20 bg-warm-cream/10 text-warm-cream transition-colors duration-150 hover:border-amber-glow hover:bg-amber-glow hover:text-pure-white';
+                    'focus-heritage inline-flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl border border-warm-cream/20 bg-warm-cream/10 text-warm-cream transition-colors duration-150 hover:border-amber-glow hover:bg-amber-glow hover:text-walnut-brown';
 
                   if (
                     typeof configuredUrl === 'string' &&
@@ -415,7 +415,7 @@ export function Footer({
       </Container>
 
       {/* Bottom Copyright & Fulfillment Strip */}
-      <div className="border-t border-warm-cream/15 bg-walnut-brown-dark/60">
+      <div className="border-t border-amber-glow/20 bg-walnut-brown-dark/85">
         <Container className="py-4">
           <div className="flex flex-col items-center justify-between gap-2.5 text-center text-xs text-warm-cream/80 md:flex-row md:text-left">
             <p>
@@ -457,9 +457,9 @@ export function Footer({
         {activeDialog && (
           <div className="space-y-3 text-sm leading-relaxed text-walnut-brown/90">
             {DialogIcon && (
-              <div className="inline-flex items-center gap-2 rounded-xl border border-amber-glow/30 bg-warm-cream/65 px-3 py-2 text-xs font-medium text-walnut-brown">
+              <div className="inline-flex items-center gap-2 rounded-xl border border-sage-green/35 bg-sage-surface/35 px-3 py-2 text-xs font-medium text-walnut-brown">
                 <DialogIcon
-                  className="h-4 w-4 shrink-0 text-amber-glow"
+                  className="h-4 w-4 shrink-0 text-sage-green"
                   aria-hidden="true"
                 />
                 <span>Ramesh Sweet Shop • Official Store Notice</span>

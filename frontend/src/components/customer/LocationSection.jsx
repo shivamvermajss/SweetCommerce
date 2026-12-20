@@ -46,8 +46,8 @@ function ChunarLandmarkMapArtwork({ googleMapsUrl }) {
           width="148"
           height="92"
           rx="16"
-          fill="#87A96B"
-          fillOpacity="0.16"
+          fill="#6B8F47"
+          fillOpacity="0.18"
         />
         <rect
           x="408"
@@ -55,14 +55,14 @@ function ChunarLandmarkMapArtwork({ googleMapsUrl }) {
           width="156"
           height="104"
           rx="18"
-          fill="#87A96B"
-          fillOpacity="0.14"
+          fill="#6B8F47"
+          fillOpacity="0.16"
         />
 
         {/* Secondary Neighborhood Streets */}
         <path
           d="M0 98H600M0 226H600M148 0V320M448 0V320"
-          stroke="#5A3E2B"
+          stroke="#2F3B24"
           strokeOpacity="0.11"
           strokeWidth="8"
         />
@@ -76,23 +76,23 @@ function ChunarLandmarkMapArtwork({ googleMapsUrl }) {
         />
         <path
           d="M-20 272C120 218 220 156 312 146C414 134 504 92 620 48"
-          stroke="#D5851F"
-          strokeOpacity="0.5"
+          stroke="#6B8F47"
+          strokeOpacity="0.55"
           strokeWidth="2"
           strokeDasharray="8 8"
           strokeLinecap="round"
         />
 
         {/* Location Halo */}
-        <circle cx="300" cy="148" r="46" fill="#D5851F" fillOpacity="0.14" />
+        <circle cx="300" cy="148" r="46" fill="#E8B87A" fillOpacity="0.24" />
         <circle
           cx="300"
           cy="148"
           r="28"
-          fill="#D5851F"
-          fillOpacity="0.22"
-          stroke="#D5851F"
-          strokeOpacity="0.45"
+          fill="#E8B87A"
+          fillOpacity="0.34"
+          stroke="#6B8F47"
+          strokeOpacity="0.55"
           strokeWidth="1.5"
         />
       </svg>
@@ -100,11 +100,11 @@ function ChunarLandmarkMapArtwork({ googleMapsUrl }) {
       {/* Top Landmark Context Tag */}
       <div className="relative z-10 flex flex-wrap items-center justify-between gap-2">
         <span className="inline-flex items-center gap-1.5 rounded-full border border-walnut-brown/15 bg-pure-white/95 px-3 py-1 text-xs font-semibold text-walnut-brown shadow-2xs backdrop-blur-xs">
-          <MapPin className="h-3.5 w-3.5 text-amber-glow" aria-hidden="true" />
+          <MapPin className="h-3.5 w-3.5 text-sage-green" aria-hidden="true" />
           <span>Chunar Tehsil / Kachari Area</span>
         </span>
 
-        <span className="rounded-full border border-sage-green/40 bg-sage-green-tint/95 px-2.5 py-1 text-[11px] font-semibold text-walnut-brown">
+        <span className="rounded-full border border-sage-green/40 bg-sage-surface/75 px-2.5 py-1 text-[11px] font-semibold text-walnut-brown">
           Chunar • Mirzapur, UP
         </span>
       </div>
@@ -130,9 +130,9 @@ function ChunarLandmarkMapArtwork({ googleMapsUrl }) {
           href={googleMapsUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="focus-heritage inline-flex items-center gap-1.5 rounded-xl border border-walnut-brown/20 bg-pure-white/95 px-3.5 py-2 text-xs font-semibold text-walnut-brown shadow-xs transition-colors hover:border-amber-glow hover:text-amber-glow"
+          className="focus-heritage inline-flex items-center gap-1.5 rounded-xl border border-walnut-brown/20 bg-pure-white/95 px-3.5 py-2 text-xs font-semibold text-walnut-brown shadow-xs transition-colors hover:border-sage-green hover:text-sage-green"
         >
-          <Navigation className="h-3.5 w-3.5 text-amber-glow" aria-hidden="true" />
+          <Navigation className="h-3.5 w-3.5 text-sage-green" aria-hidden="true" />
           <span>Open in Google Maps</span>
           <ExternalLink className="h-3 w-3" aria-hidden="true" />
         </a>
@@ -213,7 +213,7 @@ export function LocationSection({ businessSettings = null, className = '' }) {
                 <div className="mt-5 space-y-4 border-t border-walnut-brown/12 pt-5 text-sm">
                   {/* Confirmed Location */}
                   <div className="flex items-start gap-3">
-                    <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-amber-glow/30 bg-amber-glow/12 text-amber-glow">
+                    <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-amber-glow/55 bg-amber-glow/25 text-walnut-brown">
                       <MapPin className="h-4 w-4" aria-hidden="true" />
                     </span>
                     <div>
@@ -228,7 +228,7 @@ export function LocationSection({ businessSettings = null, className = '' }) {
 
                   {/* Opening Hours Slot */}
                   <div className="flex items-start gap-3">
-                    <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-sage-green/40 bg-sage-green-tint text-sage-green">
+                    <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-xl border border-sage-green/40 bg-sage-surface/55 text-walnut-brown">
                       <Clock className="h-4 w-4" aria-hidden="true" />
                     </span>
                     <div>
@@ -257,7 +257,7 @@ export function LocationSection({ businessSettings = null, className = '' }) {
                             <p>
                               <a
                                 href={`tel:${contactPhone}`}
-                                className="focus-heritage rounded font-medium hover:text-amber-glow"
+                                className="focus-heritage rounded font-medium hover:text-sage-green"
                               >
                                 {contactPhone}
                               </a>
@@ -285,7 +285,7 @@ export function LocationSection({ businessSettings = null, className = '' }) {
                   href={googleMapsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`${BUTTON_BASE_CLASSES} ${BUTTON_SIZE_CLASSES.md} bg-amber-glow text-pure-white shadow-sm hover:bg-amber-glow-hover active:bg-amber-glow-hover`}
+                  className={`${BUTTON_BASE_CLASSES} ${BUTTON_SIZE_CLASSES.md} bg-walnut-brown text-pure-white shadow-sm hover:bg-forest-moss-hover active:bg-walnut-brown-dark`}
                 >
                   <Navigation className="h-4 w-4 shrink-0" aria-hidden="true" />
                   <span>Get Directions</span>
@@ -332,9 +332,9 @@ export function LocationSection({ businessSettings = null, className = '' }) {
                 </div>
               )}
 
-              <div className="mt-3.5 flex items-center gap-2 rounded-xl border border-amber-glow/25 bg-warm-cream/65 px-3.5 py-2.5 text-xs text-walnut-brown/85">
+              <div className="mt-3.5 flex items-center gap-2 rounded-xl border border-sage-green/35 bg-sage-surface/40 px-3.5 py-2.5 text-xs text-walnut-brown/85">
                 <Info
-                  className="h-4 w-4 shrink-0 text-amber-glow"
+                  className="h-4 w-4 shrink-0 text-sage-green"
                   aria-hidden="true"
                 />
                 <span>
