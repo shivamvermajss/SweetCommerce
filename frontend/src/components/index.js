@@ -46,3 +46,4 @@ export { LocationSection } from './customer/LocationSection.jsx';
 // Admin Console Components
 export { AdminStatCard } from './admin/AdminStatCard.jsx';
 export { VariantEditor } from './admin/VariantEditor.jsx';
+export { StatusUpdater } from './admin/StatusUpdater.jsx';
